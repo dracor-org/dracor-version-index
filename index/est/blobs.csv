@@ -9,12 +9,15 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0d02cf08d9ae445d9329574b432ac8453e4cc935,true,false,est000014,,,,kroonu onu,kunder
 0d5013b7f9ff90fec0340d3a2d3b34f22ab27016,true,false,est000018,,,,kosjakased,koidula
 0d643bc82a002c76f02d4abe1b101fdd62ab5fac,true,false,est000017,,,,kuningal on kulm,tammsaare
+0d7d60efc499cca1ff7cc704020bc9ea1e8eb93d,true,false,est000021,,,,porunud aru onnistus,raudsepp
 0f30bab24e8905164a7d15a8b6a404cb41e09e39,false,false,,,,,,
 0fb4e4b86dc73f5ca84e63fa6211461796af65df,true,false,est000001,,,,kauka jumal,kitzberg
 1227979ef7024b6b1b9b2411dce70fd818333f50,true,false,est000035,,,,puwe talus,kitzberg
 168ab1f4b0d29aba95891ea732a43def402d64e8,true,false,est000023,,,,rattsepp ohk,kitzberg
 168e7897d1454ddc6def4d8b39f00f215dbb7a0f,true,false,est000004,,,,kapsapaa,luts
+1b208972729c4cf53919a029b54b18338cdfce1d,true,false,est000041,,,,enne kukke ja koitu,kitzberg
 1c4136a3276ac347baffdccf43106e0d0cfab94f,true,false,est000019,,,,kosjaviinad ehk kuidas tapiku pere laulupidule sai,koidula
+1db7a06d803c2514b8c98114ffbb69f8d8d13bc4,true,false,est000008,,,,sinimandria,raudsepp
 1de32eb88c1c3e8234ef7ec1993532c165c21447,true,false,est000030,,,,tuhalabida valitsus,jannsen
 1f7ae238a022da0e0f8e1da28e22d4c68434ff63,false,false,,,,,,
 1fbb80e1959598b932f4636aff2655c92846b2cb,true,false,est000015,,,,side,vilde
@@ -34,6 +37,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 37b16e592bf05b06c48c86664a7560510342b50e,true,false,est000020,,,,laul onnest,luts
 38a22fd13c8c8522d5bf955e0f9f3d70ebfba68f,true,false,est000029,,,,kihlvedu 5000 rubla paale,jannsen
 38af2a975c960f8ccc239edcfb91b742042db873,true,false,est000018,,,,kosjakased,koidula
+38c6a21e69086730ca1cf7da2dfac3e68947a8ba,true,false,est000033,,,,punga mart ja uba kaarel,kitzberg
 3a4410ae4c4d41407c9dd1712dc104ced3e24a6c,true,false,est000037,,,,paunwere,luts
 3bacb9830d1bd96aa03bb7058fadb7b390d196c7,true,false,est000008,,,,sinimandria,raudsepp
 3d637f31df73fa46899f80a378cee5c01305c2e8,true,false,est000002,,,,saaremaa onupoeg,koidula
@@ -52,9 +56,14 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 4f46b680ecaeb04dbc2e89a19481a96f25af8222,true,false,est000015,,,,side,vilde
 5143084b9aac028aff8bd571b8aefe1f2d38dbc6,true,false,est000005,,,,parmi jaagu unenagu,
 528baada98ba4d7b3cc74f484a090ec71eb31dca,true,false,est000034,,,,wana wanaga ja noor noorega ehk igale potile kohane kaas,kitzberg
+538b43a8b4d2911eeb43353cf657947334c582d0,false,false,,,,,,
+55989c616c32e927175df6c6cac5637b3e118c9e,true,false,est000023,,,,rattsepp ohk,kitzberg
 56bfb2d45e500aef41463fab8bcfff3f0ec3d255,true,false,est000028,,,,vaheliku vapustused,raudsepp
+590375d43c04ad8732c49c6b5116553ee924f612,true,false,est000011,,,,mikumardi,raudsepp
 5c0624d01409efc87c1c4d923f2d98488c1e50b3,true,false,est000007,,,,juudit,tammsaare
 5cc8b23dc729b5f3efea5e8373d653fab418e63f,true,false,est000015,,,,side,vilde
+5ce25c186962d54f979bda9a048e20435d0b9b5d,true,false,est000023,,,,rattsepp ohk,kitzberg
+5e6ce24107e1f690ff9cd412b180d024debaa2a0,true,false,est000040,,,,sinihallik,luts
 5f08155353a84927dbb3f92a11cc2d0ea3876938,true,false,est000013,,,,muru miku meelehaigus,kunder
 5f1b592813f0140d0c51e70f5c135f49ddda4015,true,false,est000028,,,,vaheliku vapustused,raudsepp
 626e3fc507f79f0fce1be0c3929b0bb0d53ab908,true,false,est000030,,,,tuhalabida valitsus,jannsen
@@ -62,10 +71,12 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 65d939ef4bcf650c8860560b12291332aff0c2da,true,false,est000037,,,,paunwere,luts
 67c1b0abbe7b8ae9dfa08a4fb41de49b58db2bb3,true,false,est000027,,,,tuulte poorises,kitzberg
 686e10dae704147bbe8618164791c87e15645aa2,true,false,est000008,,,,sinimandria,raudsepp
+68ba9065a01f05fb28c586772e07289218daeb67,true,false,est000018,,,,kosjakased,koidula
 6a4a142bd8c0ba96a7a1a8fa6e63d0690b760d2e,true,false,est000005,,,,parmi jaagu unenagu,jannsen
 6f9f813a14f108c1cc4ed54fd621697610845a18,true,false,est000033,,,,punga mart ja uba kaarel,kitzberg
 6fa083c6e31c89c4ab90a8abbef1ddbc30932b0f,true,false,est000044,,,,viimne pidu,luts
 6fda6e3369737fd4d8a8a04ed5f6bf9b9128de8d,true,false,est000014,,,,kroonu onu,kunder
+708693730a1f1d48f099d74a788f83777847524d,true,false,est000020,,,,laul onnest,luts
 7230d3e0d081462903e45bd59b21261dcf4d39a8,true,false,est000031,,,,ulemiste vanake,luts
 740ac7b98368c8358c51eefb76f561647b077216,true,false,est000008,,,,sinimandria,raudsepp
 75747b7d08dabab5b161582298e136d4beb993fe,true,false,est000001,,,,kauka jumal,kitzberg
@@ -74,6 +85,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 7784ec14ffc61298be7392046e8a3503bd5a9783,true,false,est000007,,,,juudit,tammsaare
 799fafd40b455e880a44dcbce88b0a77bf1cd976,true,false,est000010,,,,kalevi kojutulek,luts
 7a2c2e3c9d085ec6960462d9e57f353eca8c37eb,true,false,est000029,,,,kihlvedu 5000 rubla paale,jannsen
+8048835e33b69f386bec3c19f9caaab0dcca1498,true,false,est000001,,,,kauka jumal,kitzberg
 8183547e78963a34161251f20514d14f4ff03b28,true,false,est000012,,,,mulgi moistus ja tartlase tarkus,kunder
 83dea3b7365d836d833e8e016b5cc961b52097f1,true,false,est000012,,,,mulgi moistus ja tartlase tarkus,kunder
 84c2b9a5f7376afb2d3684b7f5e86d56192019bb,true,false,est000028,,,,vaheliku vapustused,raudsepp
@@ -128,6 +140,7 @@ bc83a82eb153114bc68b3a8656bc95e609281aa2,true,false,est000036,,,,kawal ants ja w
 bdbe6d99e94a9be895037e840bda28992d367770,true,false,est000011,,,,mikumardi,raudsepp
 bedac05011016e69ef5e5c43f661b195e7186dbd,true,false,est000001,,,,kauka jumal,kitzberg
 bff15b6fecdaa880680ce40fc0347d6ae70bf3b1,true,false,est000031,,,,ulemiste vanake,luts
+c048d5c8488c02d2aecccef3e2e7ad1b0ba4ba45,true,false,est000001,,,,kauka jumal,kitzberg
 c1cf139f76b372b366cee56640dc649bde50b86b,true,false,est000002,,,,saaremaa onupoeg,koidula
 c362b54b0d504b17208752c7d599b005ce384204,true,false,est000030,,,,tuhalabida valitsus,jannsen
 c556070332ef5d2879b2460e1a9b47b2506d1fd5,true,false,est000016,,,,kosjasoit,kitzberg
@@ -138,6 +151,7 @@ c84a149e7c1384b2166c9703b1e8acc1aa144fb5,true,false,est000032,,,,vedelvorst,raud
 c9e63f055e8c382b9bfed1f50aeb366d9ed5523b,true,false,est000001,,,,kauka jumal,kitzberg
 cae1ca23e28210cbf1b7133e8bd49700bf940833,true,false,est000014,,,,kroonu onu,kunder
 cb56fed6098f8710ba6fbfef0c3ba6c54f5ca7dd,true,false,est000041,,,,enne kukke ja koitu,kitzberg
+cb5fb0d03bb26879207b97c2438b8b99af778f1e,true,false,est000034,,,,wana wanaga ja noor noorega ehk igale potile kohane kaas,kitzberg
 cceea4f0c9b33d92818a9109532cae1a39b508e1,true,false,est000021,,,,porunud aru onnistus,raudsepp
 cee3f082a35c32fd5a954c1afad8e7602f112367,true,false,est000013,,,,muru miku meelehaigus,kunder
 d011838370604b7f21460ff1c6a019b78e5145d6,false,false,,,,,,
@@ -163,6 +177,7 @@ f0da74d7ca7ed45cee858b47cb15319def79572f,true,false,est000003,,,,sarane mul k,ko
 f36324b4c2d55ca24a3c6ef8f85467157a280b2b,false,false,,,,,,
 f3e5b7253dacc7ca40694b596928ac51311d4493,true,false,est000017,,,,kuningal on kulm,tammsaare
 f4d64b3791f10e11c732038e6132082fbe29d951,true,false,est000018,,,,kosjakased,koidula
+f674345c48df25e25a3fce57aef1975deb223191,true,false,est000019,,,,kosjaviinad ehk kuidas tapiku pere laulupidule sai,koidula
 f8c8ea88c9066e924d525b0878f03604b4b0397c,true,false,est000005,,,,parmi jaagu unenagu,
 fc2849e07fbba450951e4addbaf2ae53fb3b15b4,true,false,est000012,,,,mulgi moistus ja tartlase tarkus,kunder
 fcd6747b530f860b2fdab9a9943f4aaa6f56041c,true,false,est000041,,,,enne kukke ja koitu,kitzberg

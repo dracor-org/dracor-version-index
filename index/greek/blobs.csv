@@ -2,6 +2,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 002ad6f3ef0f5092268bea78d059b90a73818800,true,false,greek000017,,,,frogs,q43353
 0038bbc6546a7bcc3a6418d8578df53383f8b0b8,true,false,greek000031,,,,ρησος,q48305
 00694e03819d878ca12d081ea31a752529b75920,true,false,,greek000038,,,philoctetes,q7235
+0073305e6f8d5b7460fa86845a2ff5ebd60151aa,true,false,greek000026,,,,αγαμεμνων,q40939
 007ff3597ec394ceb166ac89394d1997bd5be779,true,false,,,GreekDraCor,14,wasps,aristophanes
 008d8fbc4ec8dc02468f246a7b25110eab477a69,true,false,,,GreekDraCor,16,lysistrata,aristophanes
 00e4fecaa101ebf72db27d06aa2d3c7629a9d667,true,false,greek000033,,,,ειρηνη,q43353
@@ -26,6 +27,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0313ca63a09df6eacf88211299cb9f0f1ebd403a,true,false,,,GreekDraCor,34,ion,euripides
 031e0e9053289125cb10779fcd5bf4b3346ae539,true,false,greek000036,,,,oedipus at colonus,q7235
 033f4d5034f904c962c207f775e0cf17ba52213c,true,false,,greek000009,,,thesmophoriazusae,aristophanes
+03710419ae681c3bf8a10c75d676f7d4812813c1,true,false,greek000015,,,,οιδιπους τυραννος,q7235
 037f2b7b13b55dfb3d1296df8c19774f2f7addbc,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
 03c2b5a00cf9fc49676ad4b6e393286ed62f8c44,true,false,,greek000027,,,ecclesiazusae,aristophanes
 041a3f064a8fb541bb3529bd1a14a31512f66a02,true,false,,,GreekDraCor,18,ichneutae,sophocles
@@ -39,6 +41,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 04e021f6f5828ffcc5a865255840d0398ebbeac4,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 05114400f48ac19e933b1df58a5383ff6fb01f6a,true,false,,greek000005,,,seven against thebes,aeschylus
 05124335cb5e892537b2eb5551472ce2165ab3b4,true,false,greek000031,,,,rhesus,q48305
+0524980155095f58f21bf455f40e09771ff0aee8,true,false,greek000037,,,,πλουτος,q43353
 05544c9afb6933a6381681f95dc3460ef79f1d81,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 0569f92d49936014d592a419739db4c0a829f1dc,true,false,greek000042,,,,αλκηστις,q48305
 0579f42e56cdcdbc17016683da08eb273c81aedb,true,false,,greek000007,,,ajax,sophocles
@@ -51,12 +54,14 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0665ce6e9b782fe66f197e0bf5d920bf5c7caf6c,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 066e21fec6ee5ba04bb7508c28067e821c343dae,true,false,greek000034,,,,ion,q48305
 0671e751a28c7a2a64a8f05a99f13dd8d65e089d,true,false,greek000038,,,,φιλοκτητης,q7235
+0676170d7144a07b97ec8416cfd73601e9c50c54,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 06780c88404979b6e48efaaaffc883da34e7677e,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 067d7b54de6c1ef729ff60c0ad0adfd14f23267b,true,false,greek000011,,,,prometheus bound,q40939
 067f417aeaaf89188ccf920c9484f0f9711f8b36,true,false,,greek000001,,,bacchae,euripides
 06aac1f89c1e5b5b414b7d2f94cc0529625174c4,false,false,,,,,,
 06bd8672e65b4936982984109cce642869f10e24,true,false,greek000001,,,,βακχαι,q48305
 06ced32ebf1134e7277732cf17ed2f94137c613b,true,false,,greek000028,,,iphigenia in aulis,euripides
+06e80440a9a7b3b3afdd37067d15fbf1c452a360,true,false,greek000021,,,,ηλεκτρα,q7235
 06e87925a3717027831ea6ddf16212fbf533639f,true,false,,greek000008,,,libation bearers,q40939
 06f401702427a0248aee3eb3ef13e4fe8dad2d71,true,false,,greek000011,,,prometheus bound,aeschylus
 072551e6fbb241e4c40381ebc0cf9f29950055f8,true,false,greek000004,,,,ευμενιδες,q40939
@@ -78,6 +83,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0908367366d6ec26d4d9ff8e4d3016d8808ed7b6,true,false,,greek000029,,,helen,euripides
 092b64df99bc55310226952ea6b5192ae9af40e5,true,false,greek000001,,,,βακχαι,q48305
 094311a3ab69e43accc576eef5a6a3876a9a75df,true,false,greek000019,,,,τρωαδες,q48305
+094fe74633bcffad8e8b9ce31c57629b788168a1,true,false,greek000012,,,,ορνιθες,q43353
 095ffefc9f5b5f43310e0354c89be11fd6d59a04,true,false,,greek000006,,,suppliants,euripides
 099b14c0b4047754fcdf5f2bdda4d7c61a3bfe0c,true,false,,,GreekDraCor,27,ecclesiazusae,aristophanes
 09ab995c5953d8642b292d01f7ce392b5bcc0071,true,false,greek000032,,,,αχαρνης,q43353
@@ -85,6 +91,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0a45be9de4b5e7eb5fc9c27b90120f49e778e51a,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 0a4d67571d0b15435bbdd01502d51045facd24ce,true,false,,greek000009,,,thesmophoriazusae,aristophanes
 0a65963e3334d49c4b9794a06e8b3578048b09c1,true,false,,,GreekDraCor,21,electra,sophocles
+0a7612465f9e9bbe1217d2aed93ba2c75416a0fb,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 0a8b2bfcbd1fed194507936d44d0a2c5162b66e5,true,false,greek000029,,,,helen,q48305
 0ac3ae2a6b55bed2fee9023a2d95a38e69e605a6,true,false,greek000014,,,,σφηκες,q43353
 0ace58eec3394df47a38e31ffe9f599bcdc6cd3a,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
@@ -104,6 +111,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0bfdb543ac55e477a704041dd5d1adf898eae4ad,true,false,greek000012,,,,ορνιθες,q43353
 0c49dbe3e98a43082910e986a1454245e92048ab,true,false,greek000012,,,,birds,q43353
 0c4a90ebe607981e8687ab2ea0632bc1af2d2655,true,false,,greek000034,,,ion,euripides
+0c73341b30495314607950796839bd25e7c473e8,true,false,greek000018,,,,ιχνευται,q7235
 0c7ee239dce9ad65a2620cabdeec981c4724dd20,true,false,,,GreekDraCor,2,iphigenia in tauris,euripides
 0c8b9ea46551cf3e78eb7c5496ee3404485caa75,true,false,,greek000012,,,birds,aristophanes
 0ca85d9e0d7f4ecf5f910bd63ffd5dcf5ccfc0e2,true,false,greek000015,,,,οιδιπους τυραννος,q7235
@@ -132,6 +140,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 0efeaed9a7b9a1114547a691f17e997799e6a043,false,false,,,,,,
 0f089e93076f72c49a74ae97d4ee4eaf010c4906,true,false,greek000022,,,,persians,q40939
 0f20a07e1febdfc7735910c9e84593074802f89a,true,false,,greek000009,,,thesmophoriazusae,q43353
+0f4df359b71f42375cdd666dd6d04731f7b56fa2,true,false,greek000014,,,,σφηκες,q43353
 0f662727a2d5ff17e6045e8076cb922457d1a7da,true,false,,greek000003,,,hecuba,q48305
 0f9adc5b9cfbd1398a57c5cf35745945d1986f9d,true,false,greek000040,greek000040,,,δυσκολος,q118992
 0fdde3c00aee1eae8a848abc660b77e94e5b80fa,true,false,,greek000021,,,electra,sophocles
@@ -148,6 +157,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 10c57f797997f31f59d4cd8e56513c8dfe645fa0,true,false,greek000032,,,,acharnians,q43353
 10d1aa489e75fd2212bdaa4062303bb53d6f5d1b,true,false,greek000005,,,,επτα επι θηβας,q40939
 10fd48244a97c42df5621e7a81119772d417c5f2,true,false,greek000016,,,,lysistrata,q43353
+10ff4a09b6a956da6a5a0ef4e366df8de5f5d26c,true,false,greek000033,,,,ειρηνη,q43353
 1139fcec573d85af656bbae5c301f2c46f247166,true,false,,,GreekDraCor,21,electra,sophocles
 113e159996033ff54a18d3380ea7db1b5167827b,true,false,greek000034,,,,ιων,q48305
 114d346b1b0f98ba71d1170c16b7687eac470f19,true,false,greek000018,,,,ichneutae,q7235
@@ -179,6 +189,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 145afaaf3b7a7312b40414cebff92f3acca3595c,true,false,greek000017,,,,βατραχοι,q43353
 145ce725bc644daa751ebeedb86f3ea67a2beb7f,true,false,greek000033,,,,ειρηνη,q43353
 145d0c7df087ec17438d1b7d788e520a9e95de26,true,false,,greek000019,,,the trojan women,euripides
+1476195d361243b32d4c926b441a8df1af342907,true,false,greek000024,,,,τραχινιαι,q7235
 14838bc590e0301b387f56b501634cc6fe3aea59,true,false,greek000040,greek000040,,,dyskolos,q118992
 14b08cd2e0d5ded02722d39f8775befa931bb16f,true,false,greek000019,,,,τρωαδες,q48305
 14ca6361ae5f34fe7d6563e3a8a49dce2a3e9594,true,false,,greek000012,,,birds,aristophanes
@@ -192,6 +203,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 16200afaf0b5b1b49515ac87908ac03ea2c98808,true,false,greek000008,,,,libation bearers,q40939
 1675dc0bf6bcf3e6c4685fd62293eb3c5b8a8971,true,false,,greek000033,,,peace,aristophanes
 16d79955aaa6aa9009ec651c04b0a7adc4a1930f,true,false,,,GreekDraCor,29,helen,euripides
+16dfeed811e5038062513ce7998a0a8301ad6660,true,false,greek000021,,,,ηλεκτρα,q7235
 16fb7637f101c8841b06259c677d49efa2cdd6d0,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
 1709ebfa972d45eb7f5bd3c2eda59aa1a211c7ed,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 173d4c0b048d1c1081eed2a441e766a3608405f1,true,false,greek000020,,,,suppliant women,q40939
@@ -212,6 +224,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 1881ccbbce262dca3caca1afeb8e83abbbe5d0c6,true,false,greek000035,,,,clouds,q43353
 193aed0d242feb6a63b9a409fd9e05b2967c9afe,true,false,,,GreekDraCor,36,oedipus at colonus,sophocles
 197050c018c78564be0261d4fecd7149d0a4afd2,false,false,,,,,,
+19800836563b930e35b462cd310f23b0f928bb04,true,false,greek000034,,,,ιων,q48305
 198716980e2a544e49ccc1d0465254d8b7df4ddb,true,false,greek000025,,,,antigone,q7235
 198e48d93109cabbe627017c7eb1c8a172d49f1c,true,false,greek000040,greek000040,,,δυσκολος,q118992
 19b14d802b9b9c0b72d0adb8dc62d7cf340f2c7b,true,false,,greek000020,,,suppliant women,aeschylus
@@ -221,6 +234,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 1a60a1a2f676e7d8eaf35a1dafee69ba33a18810,true,false,,,GreekDraCor,9,thesmophoriazusae,aristophanes
 1a97993cae8448b4bd2b5f0666e688e2849a0f53,true,false,,,GreekDraCor,38,philoctetes,sophocles
 1a9f89fcede79911b43ec208ae1e943a65b307a3,true,false,greek000009,,,,thesmophoriazusae,q43353
+1aa0bd07be47584ef9e82e267dbadf2ce8857301,true,false,greek000018,,,,ιχνευται,q7235
 1aa0da65900b52ad34e5dbcd4897b186c00c351a,true,false,greek000005,,,,seven against thebes,q40939
 1ac4433f607e40bb29900d44ffc137a182c4956e,true,false,,greek000033,,,peace,aristophanes
 1ace5058b2c339efb40566236ef28b1890550853,true,false,greek000027,,,,ecclesiazusae,q43353
@@ -241,6 +255,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 1c0a97f7a11c3c0f1bf422aedb7d8d487a73333d,true,false,,greek000004,,,eumenides,aeschylus
 1c13c92e8a62e623813c7eaf484b46d8532a9fe5,true,false,greek000038,,,,philoctetes,q7235
 1c1bc8efece1a0ad3309d74e9a1c6165f116553c,true,false,greek000007,,,,αιας,q7235
+1c39b35459621856fd526a548339461d80560e60,true,false,greek000043,,,,μηδεια,q48305
 1c60c15e654594f8b9ccec63d24021ceeb0bc16a,true,false,greek000019,,,,τρωαδες,q48305
 1c7dfcf9f2e72be19f0fea15df249902b97f06ab,true,false,greek000015,,,,οιδιπους τυραννος,q7235
 1c999418b2d0b673466ab2e17d22449c89bae564,true,false,greek000022,,,,περσαι,q40939
@@ -254,6 +269,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 1e4951c352374c35a053361363f6e3298a87f113,true,false,greek000012,,,,ορνιθες,q43353
 1e4baecd806a4b266b1072d3b7571fcf64072b53,true,false,greek000012,,,,ορνιθες,q43353
 1e77d0db6949a1dfdf96fa236610d5257745b892,true,false,,greek000009,,,thesmophoriazusae,aristophanes
+1e7cf4efd1dee7210287296672e25125a39161ea,true,false,greek000041,,,,κυκλωψ,q48305
 1e8874ec8318bf3dffb80b06c6302b5944e01238,true,false,greek000020,,,,suppliant women,q40939
 1eae10c022a5bac6f1a9508382c66e9a9e0fd4a0,true,false,greek000031,,,,ρησος,q48305
 1eb28e86599b668fca33d798fd5746459c5d5cc6,true,false,greek000020,,,,suppliant women,q40939
@@ -284,11 +300,14 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 21d11dda3cd4942875d864aa734fa0a5a53a9f15,true,false,greek000020,,,,suppliant women,q40939
 21d40dcae159e69786203d8cf14a5f19f7e8a129,true,false,,greek000009,,,thesmophoriazusae,aristophanes
 21d7b450606a6f113ac5b7ff888f2f2539b870db,true,false,greek000020,,,,suppliant women,q40939
+21dfd15c286e86fbd73149b2bd063a46c38790d1,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
 220256fe35bdbcd65c5382e1974ad296abc969e9,true,false,,greek000026,,,agamemnon,aeschylus
 2236fffa376c43b61fb86f1ab5298ae625b5eb69,true,false,greek000025,,,,αντιγονη,q7235
+2250d83a78d263251cf1fbc3965fdafa23ed5b59,true,false,greek000024,,,,τραχινιαι,q7235
 22521668fb1b6212fe712ff769f46582b151a07a,true,false,greek000023,,,,orestes,q48305
 2267dc81e01ef1c74e36537d7a7b128b44d88ec6,true,false,greek000023,,,,ορεστης,q48305
 226e0b2500c395124ac6070afc0b777becb2df7b,true,false,,greek000009,,,thesmophoriazusae,aristophanes
+2296185e83c9f73d748233c86f8d168d905293d0,true,false,greek000041,,,,κυκλωψ,q48305
 22c52e9aaaf34bbf4365594ada05528882310973,true,false,,greek000004,,,eumenides,aeschylus
 22d7c08bb3b715b0251d0a6c24a99e96120c5f4c,true,false,greek000011,,,,prometheus bound,q40939
 22e5ce4c2e84c9147802a5593ad98b68d9695b3c,true,false,,greek000005,,,seven against thebes,aeschylus
@@ -299,6 +318,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 23ef7ea4d84baa1614485b851401296f85db9c14,true,false,,greek000018,,,ichneutae,sophocles
 241965165f3fa9aaa3cbd8edb81a1a56b03a7ba3,true,false,,greek000033,,,peace,aristophanes
 243ad5bf73bc0985da36ac2903d8745a71596512,true,false,greek000018,,,,ιχνευται,q7235
+244cc9efcc0597e2209e26277e929ccd89957982,true,false,greek000020,,,,ικετιδες,q40939
 245115a8590ab7899307d2cc2d9d6a35bfc0d27c,true,false,greek000031,,,,ρησος,q48305
 24a6ff83cc961d05e51e7133d3292626f4c04667,true,false,,greek000023,,,orestes,euripides
 24bff75982d1b45dd8b0d3bc010199b75a408561,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
@@ -338,6 +358,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 28654ca44c61a797571ce3e29db88a338a29b189,true,false,greek000005,,,,seven against thebes,q40939
 2883bf2b6aa5ae4b37725f6a33def60d19c768ee,true,false,greek000012,,,,ορνιθες,q43353
 28a5f8a231a1c38954635d3a30d53be30c92a192,true,false,greek000043,,,,μηδεια,q48305
+28add172d27547a290e03e52e374179a62de32fa,true,false,greek000001,,,,βακχαι,q48305
 28cce337339b6de04c9258830a1e9277991faeb3,true,false,,greek000026,,,agamemnon,aeschylus
 28e7c901071c3b30f15986edb8095fbcafc1e7bc,false,false,,,,,,
 28ec4dc8844b68c66aa64108b0093a516d085c97,true,false,,greek000002,,,iphigenia in tauris,euripides
@@ -389,6 +410,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 2d0ce32a1209f925a8dfabedcf350318a54db6a0,true,false,greek000039,,,,ηλεκτρα,q48305
 2d3c32481fd5dd1b5c9ba0042b7092a800cbeca2,true,false,,greek000024,,,trachiniae,sophocles
 2d4a77c9e56f886dfc67f8f3312dda6427d9a9fa,true,false,greek000037,,,,πλουτος,q43353
+2d8d6c7cb23841d6720112eab7fcd0a4d0546091,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
 2dcb9e244c6053e039e27ea31170d6813704f429,true,false,greek000008,,,,χοηφoρoι,q40939
 2e14820bac0687f55d0d8831eff86dce44bb0ae4,true,false,,,GreekDraCor,2,iphigenia in tauris,euripides
 2e40b0ab13ce471d519fdecbdad1873d36c392d5,true,false,,,GreekDraCor,20,suppliant women,aeschylus
@@ -424,6 +446,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 31a3a17067b9b33f4b2dda987399c42497fbed8b,true,false,greek000030,,,,φοινισσαι,q48305
 31e7e6599213f4e096d736c4b7236acede4cbfa4,true,false,,greek000015,,,oedipus tyrannus,sophocles
 31ef7c41a5912cfcaf536e9607bd34e3695013fb,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
+32265f10cd3cd3c8acbfbf685d22f1e7aef88095,true,false,greek000003,,,,εκαβη,q48305
 322705826157c31acdc40076b4f4014b8c3e88cc,true,false,greek000012,,,,ορνιθες,q43353
 327d4fca44fb228f541e653dceb9e9585e92439f,true,false,greek000030,,,,phoenissae,q48305
 328b241881370e0658167828bf6dc1d58187c69d,true,false,,greek000035,,,clouds,aristophanes
@@ -464,6 +487,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 35faafa924753fd08eed66f3ac01893add7daefe,true,false,,greek000036,,,oedipus at colonus,q7235
 36019cea4ae3303593cd2eb0a730bc1c66b1006f,true,false,greek000020,,,,ικετιδες,q40939
 361c88129ee2c5969b2c221ac5db0f887c8042f5,true,false,,,GreekDraCor,13,heracles,euripides
+3636b78c53848c7270daa6546123ee5fe4120e77,true,false,greek000030,,,,φοινισσαι,q48305
 36430ae748a3dbe3ac9dabfb18344022000d2de9,false,false,,,,,,
 3659239f623883efaf5426b1f49024682bb328f3,true,false,,greek000006,,,suppliants,euripides
 3665933df76ae0bf8d942c8ebcb1c4edb4c015c5,true,false,greek000023,,,,ορεστης,q48305
@@ -529,6 +553,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 3cdfeb0dbc1722087623b8a5a9418a7ea77f6a91,true,false,,greek000039,,,electra,q48305
 3ce9763724fd2b14aa259957cce0437f4372055a,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 3d1ecf5493b12548b0e01d50c1aca66c943d6833,true,false,,,GreekDraCor,28,iphigenia in aulis,euripides
+3d2c5de18655249b4d278d37de42dcf26958ad5d,true,false,greek000044,,,,ηρακλειδαι,q48305
 3d42ba8fb507e321898c55a287e220ad528babdf,true,false,,,GreekDraCor,34,ion,euripides
 3d4493d5651758aa12a56200f0902ae236a8657d,true,false,greek000022,,,,περσαι,q40939
 3d463b3437690fdaddb96217ffa3fd37561f91a0,true,false,greek000030,,,,φοινισσαι,q48305
@@ -576,6 +601,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 41c5039fca4a51af167d132a2e39cd734e1d4869,false,false,,,,,,
 41fc0bf98e2f047aaced2137b7e3daa3732c9ded,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 428da40c11a335826d83360ed7f4c8f86cb649e0,true,false,,greek000003,,,hecuba,euripides
+429168c428cb6c06e4bae85943c25a4bdbdae7be,true,false,greek000042,,,,αλκηστις,q48305
 42a38df6def6d9954a5f9ccf203bbc5d39e52442,true,false,,greek000003,,,hecuba,euripides
 42cb6889dac4d8435c1c34fc9f580ec1499e4e1c,true,false,greek000031,,,,ρησος,q48305
 43046904ec075116312d51961441ca2d44ebaa64,true,false,greek000023,,,,ορεστης,q48305
@@ -603,7 +629,9 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 451cbf3200c5ebbc1b199482384c31166e76829f,true,false,greek000024,,,,τραχινιαι,q7235
 4525f3d7a0f3114696e5f034411792286502abde,true,false,greek000014,,,,σφηκες,q43353
 45281354201146fc35edabca1c1e16afb9f48a13,true,false,greek000012,,,,birds,q43353
+453af6857eaebf18b0a37707b7089279a6f3b37a,true,false,greek000019,,,,τρωαδες,q48305
 4549e068248d8672e6435d25ccfdcf20dda527d7,true,false,,greek000030,,,phoenissae,euripides
+458b6171b3e916ce353edf45b205a9d6e77021db,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 45c593c2d9ae5a904e2b2e245e842d210a1c59a1,true,false,greek000031,,,,ρησος,q48305
 45c95ff4c43210532b76c58f26a2ab4d2dba3d70,true,false,greek000030,,,,φοινισσαι,q48305
 45cac565e37e7a687ae7cc8d64080d5a82e8f3be,true,false,greek000007,,,,ajax,q7235
@@ -629,6 +657,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 47d167ba14988887e1ac06c77d1c1c02362dfe35,true,false,greek000011,,,,prometheus bound,q40939
 482d422a659114ddebfa82958d1c9750a910dceb,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 48433d9e3fe0b3ce811902329d00b752d9453f32,true,false,,greek000016,,,lysistrata,q43353
+485b55f6b1447c2fc39b9de4abe3165d7a4a756f,true,false,greek000022,,,,περσαι,q40939
 48644ccd0a63a4992ed666e69779c51d576669d6,true,false,,greek000035,,,clouds,aristophanes
 488987a404f0819e28ea1bb5e8a6e9da4c0ceee5,true,false,greek000004,,,,eumenides,q40939
 488ed099e6034a93fd77160e947f6d2f57a73bc5,true,false,greek000006,,,,suppliants,q48305
@@ -644,6 +673,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 49723cac5ab8b99e2995d072a2c8fb0c47472f3c,true,false,greek000025,,,,αντιγονη,q7235
 49779bd51a0dc53c45bc4d2cb4e5142fe37dff19,true,false,,greek000017,,,frogs,aristophanes
 4980ecd971040b6b4d771a5be74353741a774231,true,false,greek000037,,,,plutus,q43353
+49a9541ee2399e22ae962968cb0b107a88add564,true,false,greek000030,,,,φοινισσαι,q48305
 49c4d5fa79ce11499d20037bdd449a1ce66cc325,true,false,greek000021,,,,electra,q7235
 49e32ba8e014706947fb49a83e658cc7c0d62e8b,true,false,greek000016,,,,λυσιστρατη,q43353
 49f68ee4bf33452f4da6808adc9c571790a7b704,true,false,greek000022,,,,persians,q40939
@@ -660,6 +690,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 4b35feccc4c0a76c8433cbe876480474eacafb67,true,false,,,GreekDraCor,30,phoenissae,euripides
 4b42653db4ffc03b5506262ed5cfade12bebf133,true,false,,greek000038,,,philoctetes,sophocles
 4b8952c9caaf301cedf6293ec8bb6b8d6ed328ad,true,false,greek000008,,,,libation bearers,q40939
+4bba57973a578ff2384c233e90ba21742a0172a1,true,false,greek000029,,,,ελενη,q48305
 4bdb8c400a19b08a2980299033e024081b062daf,true,false,greek000024,,,,trachiniae,q7235
 4c0b67b0d5e6dc130844c36ab9646b613d9f94ed,true,false,,,GreekDraCor,15,oedipus tyrannus,sophocles
 4c1d7cc1bfbe67ce5a0334dbb27b7c66acce0a36,true,false,greek000015,,,,oedipus tyrannus,q7235
@@ -675,6 +706,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 4d2572a21fbc5c6bc5522987590bcbb56ccdf060,true,false,greek000004,,,,eumenides,q40939
 4d517d102ecfd8fbf0710950cb07eb7d2b5fe341,true,false,greek000038,,,,philoctetes,q7235
 4d57c5e5007da41b43eae284d36681b879da8b33,true,false,,greek000005,,,seven against thebes,q40939
+4d65d39d53350881ca854beb64cda9be801dc9f7,true,false,greek000033,,,,ειρηνη,q43353
 4d6fa7438d6548fd60da5e2d166c5d83751b6e5c,true,false,greek000007,,,,αιας,q7235
 4d87d41dee4afc503340368fb9499a02dab030ce,true,false,,greek000012,,,birds,aristophanes
 4d92d70e25ea9011114019320252cc280ce1d08c,true,false,greek000001,,,,βακχαι,q48305
@@ -712,6 +744,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 510fe36e73b207fec8b038c4b33ab42c17dce5ee,true,false,greek000043,,,,μηδεια,q48305
 5117825ea58608fad72cbb6fdb298cd8fea5fa69,true,false,,greek000019,,,the trojan women,q48305
 5125cf32c17274716a76c53bf75276add3ae6ed8,true,false,greek000015,,,,οιδιπους τυραννος,q7235
+512a41ad076f0040ff95363dae7ded412f275b1e,true,false,greek000010,,,,ιππης,q43353
 512d592b3446bb477fbe95f886994186f2bea41e,true,false,,,GreekDraCor,16,lysistrata,aristophanes
 513e2813bd5c60985ed93d1636c1ac4fd8fb2738,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
 514136daa0a948184154448f1b9cacd8fe7be7fc,true,false,greek000019,,,,τρωαδες,q48305
@@ -732,6 +765,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 53170642d993d9ac704a1974980284998daecf0b,true,false,greek000014,,,,σφηκες,q43353
 532db7d845922601082969ab97d665459d480aad,true,false,greek000017,,,,βατραχοι,q43353
 534cabac6c66045820e8db7b1e8f614dd89a2430,true,false,,greek000001,,,bacchae,euripides
+536bca286a5645aff01b05732437851ec7315fe2,true,false,greek000031,,,,ρησος,q48305
 53981e0a8e5ef30a19b98b7619593a591e80f912,true,false,greek000011,,,,prometheus bound,q40939
 539f404eaa4b6814ef2b900f8b3ce0ac2399b08a,true,false,,greek000008,,,libation bearers,aeschylus
 53d45a233f261cc231a989f036f28a4148cf34b2,true,false,,greek000031,,,rhesus,euripides
@@ -760,6 +794,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 560c59ee6619214250585bfa3a4ea4bc876cec25,true,false,,greek000022,,,persians,aeschylus
 563a2ac5cbaebb70fc199e282e45d7ab5ce045fc,true,false,greek000014,,,,σφηκες,q43353
 56808e808632e72796e3122327a50ef3e485696c,true,false,,greek000025,,,antigone,sophocles
+569c731582fe96786a4512d2601fba90fd21a908,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 56a93981151ba7a58fdf35fb17ee5a116c78c3d6,true,false,greek000039,,,,ηλεκτρα,q48305
 56f464f4ec97127f4be465e06730e4c695b88874,true,false,greek000033,,,,ειρηνη,q43353
 56f48f8bf2d0199a70a8169d7e4407623eb86107,true,false,,greek000011,,,prometheus bound,aeschylus
@@ -793,6 +828,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 593364d5cb61faeaf4f06008fb4f405e01c80adc,true,false,,,GreekDraCor,12,birds,aristophanes
 59c0c7fe18b9965d60bf86e1315f455b68c603a3,true,false,greek000021,,,,ηλεκτρα,q7235
 59cdce83357ee0eb20799d8117c45d332305fee0,true,false,,greek000003,,,hecuba,euripides
+59d30e19232c36ded0ba0f9f5ca404ffd7fef181,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 59e56ff2284bf20e25ba182b08cd2e6b73fde6fc,true,false,greek000038,,,,philoctetes,q7235
 59e8a13523f69d931cffdbbcc628ed03c494fd67,true,false,greek000023,,,,ορεστης,q48305
 59f3ad22beb4019ddad8ad6b7fd31b3ec8575dc0,true,false,,,GreekDraCor,37,plutus,aristophanes
@@ -811,6 +847,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 5ad0d6726710c4b1d6f4061f11c05551a0bed058,true,false,greek000033,,,,peace,q43353
 5b10f0c73d41d4250b1f48a8d62bad771dd864e7,true,false,greek000024,,,,τραχινιαι,q7235
 5b1b5c9a01a505bb55ef24604b1b6ae4d81bf14b,true,false,greek000007,,,,αιας,q7235
+5b3a2c23de9ab9528b75d9a885c29dd802b26c2a,true,false,greek000003,,,,εκαβη,q48305
 5b434407746e0bcf94ee04f9ad13c0f94d26ea72,true,false,,greek000029,,,helen,q48305
 5b482b2f26c58d211c6d31383e2c1475e59f2038,true,false,greek000041,,,,κυκλωψ,q48305
 5b4a96886422eb14ac753a48aa74a07d34b359f9,true,false,greek000004,,,,eumenides,q40939
@@ -820,6 +857,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 5b6ab45a8dfdb76452b1d964b264d95dd276698c,true,false,,,GreekDraCor,8,libation bearers,aeschylus
 5b86120c5b02e6117fecffb0a86bdd3b77ac170d,true,false,greek000027,,,,ecclesiazusae,q43353
 5b905805f1a918377272bc50804450d35d8fb44f,true,false,greek000026,,,,αγαμεμνων,q40939
+5bb7ed02042c93dce4e707db2ae61fa3000e61a9,true,false,greek000023,,,,ορεστης,q48305
 5bd38d6a4dc2f08ba62dd1f5323558482e63ecc3,true,false,greek000013,,,,ηρακλης,q48305
 5be0254b48c40644694f0f5a8239868ee63f883a,true,false,greek000012,,,,ορνιθες,q43353
 5c1c002487d6c09287f368f82c12aff860b212f8,true,false,greek000045,,,,ιππολυτος,q48305
@@ -834,6 +872,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 5cd7e39341ea6bbfc72160c72ece008b0d6f6ea4,true,false,,greek000003,,,hecuba,euripides
 5cf55b3084579e883cd8fc636d765806ada540a4,true,false,greek000038,,,,philoctetes,q7235
 5d22ab2aef51127aeb17c629452f12336deaa6e8,true,false,greek000018,,,,ιχνευται,q7235
+5d37c43a62ec94b4a03c0be4f0faf75d13501e8c,true,false,greek000035,,,,νεφελαι,q43353
 5d3a031590b16ceb6697d8d38876e68a43838a2d,true,false,,greek000021,,,electra,sophocles
 5db0a66d425fe9cb18e8a69de55918e4a8313619,true,false,greek000003,,,,εκαβη,q48305
 5dba97edd56bcacb489f241ab3104900b823cc61,true,false,greek000024,,,,τραχινιαι,q7235
@@ -857,6 +896,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 60ab3b6c42810a950bd4c6452bf8ce5ac2f2ec4e,true,false,,greek000010,,,knights,q43353
 60b892b0046c7a99ba4b57547b4225d6622f0708,true,false,greek000004,,,,eumenides,q40939
 60b94103ff63002a4f03e06c5ae49f0b751a1999,true,false,greek000033,,,,peace,q43353
+60c7c3a022927b0021dfb1b146f99cd83214259c,true,false,greek000017,,,,βατραχοι,q43353
 60c8df3944f8610a40aeaac647277c032521803d,true,true,greek000009,,,,thesmophoriazusae,q43353
 60d300943e17b00d88a65316581ff05e7da2a5b5,true,false,,greek000020,,,suppliant women,aeschylus
 60dd451f6df283464d4d7a239e8f66d1152791d8,true,false,greek000037,,,,πλουτος,q43353
@@ -897,6 +937,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 64bc47e1e4eeb81e035057aad973cd03a159b524,true,false,greek000023,,,,ορεστης,q48305
 64eb10627db2a87065aa95aeacd7370f0de191db,true,false,,greek000014,,,wasps,q43353
 64f09e9c512442d59cd9bbe60046db7a38181399,true,false,greek000037,,,,plutus,q43353
+64f12881824ecc1c3509328cf76e5fee5a27adfd,true,false,greek000037,,,,πλουτος,q43353
 64fc2be89ea4ae0a74745b2b41f1f87a27a0c6e8,true,false,greek000018,,,,ichneutae,q7235
 651bd25248e3b47454b15640db59b3b63f8fa8b5,true,false,,greek000005,,,seven against thebes,aeschylus
 654d64ffa75e9e590d41d12953ed400c55f36074,true,false,greek000005,,,,επτα επι θηβας,q40939
@@ -923,6 +964,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 6702d288ed778b16e1256295b090010f258ce567,true,false,greek000030,,,,φοινισσαι,q48305
 671c35e6cbb75359ba9f7bb31ebf77a9dcf8e91f,true,false,greek000010,,,,ιππης,q43353
 673ed1d01edf5f0302ebc3de9f623e67ebecdfcd,true,false,greek000007,,,,αιας,q7235
+675ab5c62e53e35d7ba649f785272d3725d5ec9d,true,false,greek000035,,,,νεφελαι,q43353
 676f9cf5253040c770d6fcc4d270a79bae7d19eb,true,false,,,GreekDraCor,4,eumenides,aeschylus
 67733cc870d2e44d8c3ef204ebd21ebcaa1fdd4a,true,false,,greek000012,,,birds,aristophanes
 677a44ddd3165abc59db4c5908b4718377d5ff88,true,false,,greek000020,,,suppliant women,aeschylus
@@ -948,6 +990,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 6914acd7f77e8f24c7b0de768b5579fa1b71d9a4,true,false,greek000021,,,,ηλεκτρα,q7235
 6978d8a6f663ead5688c89c37accf1d99e88cbda,true,false,,,GreekDraCor,32,acharnians,aristophanes
 6979f536246efff035809994f5a49f2e0893c5c8,true,false,greek000020,,,,ικετιδες,q40939
+69b0a9099ec0027acd47b7a4faa2821e8c46c66c,true,false,greek000001,,,,βακχαι,q48305
 69eac7fc29bb87717cfa2f67880e8d4eeb9b3b53,true,false,greek000004,,,,eumenides,q40939
 69eadf547f58d03b725c5356908df08aaf704c00,true,false,greek000036,,,,oedipus at colonus,q7235
 69f7ff052df73482d8ec36e83168d785d9ac14ca,true,false,greek000040,greek000040,,,δυσκολος,q118992
@@ -974,6 +1017,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 6bf0ebe9cc4764b6a9b1fb5073ccc5e56ee957e4,true,false,greek000037,,,,πλουτος,q43353
 6bf768159b30fb860b5137ea09c9adc799485fa5,true,false,,,GreekDraCor,16,lysistrata,aristophanes
 6c24b44f59dc8ca7f76824f476147ffaa3b23f25,true,false,,greek000021,,,electra,q7235
+6c24e3d0d6d048a039193cf3e6f177849ec81b8b,true,false,greek000016,,,,λυσιστρατη,q43353
 6c74a60af77316c295272b1739deb393daeb557f,true,false,,greek000005,,,seven against thebes,aeschylus
 6c818b53b40366860cce3402c9aaa86f5da71107,true,false,greek000023,,,,orestes,q48305
 6c87eac5350ec42f12df0f6ff148a33b45227dc8,true,false,,greek000003,,,hecuba,euripides
@@ -998,6 +1042,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 6e42ffdf97422f0cb3a23cfeb80a2da919f42a66,true,false,greek000039,,,,ηλεκτρα,q48305
 6e88515c41891fe689759fc64a522d744e413a37,true,false,,,GreekDraCor,12,birds,aristophanes
 6eb6b4b9de84ff10b7138dbe1655ec1f52f98b0c,true,false,greek000032,,,,αχαρνης,q43353
+6eb8592d7f07a1134513229edd046b8f960bf872,true,false,greek000015,,,,οιδιπους τυραννος,q7235
 6ebdb3549762d65fbe19b04fd3a5a74fd3af1833,true,false,,greek000028,,,iphigenia in aulis,euripides
 6ee8420fba23eb1e2594f540c5e59933951b2492,true,false,,greek000017,,,frogs,aristophanes
 6ef09bc1647dd1af00ce3d2a2a321449677d9055,false,false,,,,,,
@@ -1013,6 +1058,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 6fc80b3d59df7ce73ab58f7c2504f2aef065703b,true,false,,greek000016,,,lysistrata,aristophanes
 6fe1a5ba35e8dd9e33b2cc106e385bd967e478ae,true,false,,greek000024,,,trachiniae,sophocles
 6ff7b06055bbcb628c84bf6963894dee4faae8ce,true,false,greek000012,,,,ορνιθες,q43353
+70035f62533253175c6d464cf502f633d3e72929,true,false,greek000022,,,,περσαι,q40939
 70a9002a9c77b5027c30b290da118a2e41697f56,true,false,greek000032,,,,αχαρνης,q43353
 70cd7c7d440e83cebe6bd0a1a265fe1a06da3a01,true,false,,greek000012,,,birds,aristophanes
 7104eab7a0dafe2c82e3a63540f04a6ac0e21036,true,false,,greek000007,,,ajax,sophocles
@@ -1057,6 +1103,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 74ea708b91d38ae9406af9e90d366f9079576ac3,true,false,greek000034,,,,ion,q48305
 750adb31997a40032d8f74732c321aa0e2852d6e,true,false,greek000029,,,,helen,q48305
 753e81b01bbe4b67b8291ef74ef9fbaa772400d5,true,false,greek000016,,,,λυσιστρατη,q43353
+7554bab41b5c262090ea1354e0cb4706876d3fd2,true,false,greek000020,,,,ικετιδες,q40939
 756089e76a39cccf9be9cba0b2d59ac57d23452c,true,false,greek000008,,,,χοηφoρoι,q40939
 759384cc0a6e56c63687f62b50ba6a6cebd5a759,true,false,greek000013,,,,heracles,q48305
 75a07028ec02e4830a5b4ae121467bc4643ad439,true,false,,,GreekDraCor,1,bacchae,euripides
@@ -1083,6 +1130,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 77f042072b9f0b4c6cfdd6741dc34cc93ea94989,true,false,,greek000020,,,suppliant women,aeschylus
 77f49a594bb562802935a173bc6a83b0b3c5718b,true,false,greek000029,,,,ελενη,q48305
 780b67bd6fcb89fa668f770026a25609fd7058c3,true,false,greek000034,,,,ιων,q48305
+780dab570265d78bf78f01c584c209071f1bba40,true,false,greek000006,,,,ικετιδες,q48305
 78190546b639a8ab8e158b5252a9892b5ec03ad7,false,false,,,,,,
 782c81941752951bb97b2dc7407ddbc179044aee,true,false,,greek000030,,,phoenissae,q48305
 785bf07abe621429d2cbec37b273784fff401121,true,false,greek000035,,,,clouds,q43353
@@ -1124,8 +1172,11 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 7bd7c2b335e99a0f448044071e38389ea7cd602b,true,false,greek000008,,,,libation bearers,q40939
 7bedc2b53c31ba66aa7eaca8d36cceaa10768f97,true,false,,greek000037,,,plutus,aristophanes
 7bf4ef0fcd64cb9fd5751be9533b64963d757224,true,false,greek000033,,,,ειρηνη,q43353
+7c151c7873d22c860a0d70134fdeca4bf4e3f739,true,false,greek000017,,,,βατραχοι,q43353
 7c26b0fb8931b5f811062fc615cfba433ea61d4b,true,false,greek000015,,,,oedipus tyrannus,q7235
 7c2d9d2a398903c9f82203cf7f888d68d2228128,true,false,greek000032,,,,αχαρνης,q43353
+7c3708053255f9fe76e89c9c3df52c6a7c71ece3,true,false,greek000046,,,,ανδρομαχη,q48305
+7c4cee843b34a289a720d081af029f06d52b7bca,true,false,greek000042,,,,αλκηστις,q48305
 7c6d9dfe5a634529e37dbb9892a10b95cbd07f4a,true,false,greek000032,,,,acharnians,q43353
 7c736db3ef37b2d3156c8098059939d44f7989a8,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 7c8f3b47f832a4ba74b714c24ae78cabd9fa32ba,true,false,,greek000026,,,agamemnon,aeschylus
@@ -1145,7 +1196,9 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 7d85d3bc29ce01d4054b403467d1ae2c954bcfb9,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 7d8c103be2086b14da9f92bb5af393660364a8c8,true,false,,greek000011,,,prometheus bound,q40939
 7dc6f13111197c0b5133690440b3a3b987d9ee4a,true,false,greek000037,,,,πλουτος,q43353
+7e0c7bea24866714e703b3b18f93354e134deb1c,true,false,greek000008,,,,χοηφoρoι,q40939
 7e4270e997bdf72b500b02a31cc416c167a74e8a,true,false,greek000034,,,,ιων,q48305
+7e505837ca10d087a954aec20b46a9decbbf8304,true,false,greek000005,,,,επτα επι θηβας,q40939
 7e5d1ee68977e9ac6e05acafef0ebc2b4deb0814,true,false,,greek000026,,,agamemnon,q40939
 7e618f13f1257456f0d82fb6037017a3444f1b2e,true,false,greek000038,,,,φιλοκτητης,q7235
 7e8a4f59244f2b0838ea310ff400873b17cadb2c,true,false,greek000003,,,,εκαβη,q48305
@@ -1169,6 +1222,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 80c209402fd054c8bc8695c8ccc76292d3dba70d,true,false,,greek000025,,,antigone,sophocles
 80d541fee35debda577aaa84a90a88927b2e027a,true,false,greek000016,,,,lysistrata,q43353
 80d99e6fe34f41642f392dca935d9cf2020d807a,false,false,,,,,,
+80ef6523f87f28546dd647dc3ac3df03ac278e11,true,false,greek000025,,,,αντιγονη,q7235
 8110c5a24f39eca3bf21b466eac6f543f72c01ae,true,false,greek000032,,,,αχαρνης,q43353
 8121abc6118c4d0323df93274615edd6c30089a7,true,false,greek000006,,,,ικετιδες,q48305
 8125102b01f29fac0a35a5b5ae2aa6800bc685b8,true,false,,,GreekDraCor,37,plutus,aristophanes
@@ -1176,6 +1230,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 81ff050ac7c9f31bdfb705556293d10f8f00c08c,true,false,greek000003,,,,εκαβη,q48305
 82262f9ca429b84bd696b0f34f49b0b33b80d1a5,true,false,greek000010,,,,ιππης,q43353
 822abc4c2fafb3204ec296fb482ab56aeb34de56,true,false,greek000019,,,,τρωαδες,q48305
+8240a3d28921087fe9314f2844443d149220cc7b,true,false,greek000045,,,,ιππολυτος,q48305
 8254eac80f1fec4c89031c592a103804ab0c7d6e,true,false,,greek000013,,,heracles,q48305
 82887f75d9c99896a8dff7c96f244419187b2741,true,false,greek000020,,,,ικετιδες,q40939
 828a583d57cd77ed32d3a0bcc5dde69980017279,true,false,greek000010,,,,ιππης,q43353
@@ -1200,6 +1255,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 851773e762e8ce9950eceec16a9563d81b858eb3,true,false,greek000022,,,,persians,q40939
 8537b4ccea0cbf1f2c3cf85a378668f8909dc83c,true,false,,,GreekDraCor,33,peace,aristophanes
 853975a7ce3bb0da5cc93fc864c5963120f79513,true,false,greek000037,,,,πλουτος,q43353
+855f547c3b4733a76d89f9cfa0ce308ddf3cc9b3,true,false,greek000046,,,,ανδρομαχη,q48305
 858cb7dc452e5a28171b15f3a6737b2182f07bf5,false,false,,,,,,
 85a69dff88a267c651ab700c6d8f7f7a11071ed8,true,false,greek000025,,,,antigone,q7235
 85a7df72c1dfadc20d4efbd256d15f87c549bfe3,true,false,,greek000036,,,oedipus at colonus,sophocles
@@ -1208,6 +1264,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 8605d5184a9c9c954eecd850b824e3d016676bec,true,false,greek000026,,,,agamemnon,q40939
 865c33da1671af64a7f1902f6290b457a852f3c9,true,false,,greek000031,,,rhesus,q48305
 86767ccc07a9c426823a3461e0ea8af5b64b4da1,true,false,greek000045,,,,ιππολυτος,q48305
+8680758f11b37cb70503eed6b415ba734103edf6,true,false,greek000006,,,,ικετιδες,q48305
 86a2ea79509f321bbd5969d3da54c43370e39708,false,false,,,,,,
 870059141de5ff812248df4d89b5cb3a0ff6f494,true,false,greek000015,,,,oedipus tyrannus,q7235
 8705808fba2bff737ea7448f2a1d5c72c6aab13f,true,false,,greek000033,,,peace,aristophanes
@@ -1217,8 +1274,10 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 8742176b19f0c788ac2872e12962e670a1c27f17,true,false,,,GreekDraCor,35,clouds,aristophanes
 8763afa4c700acb762b56d8f8ac00bbf247f600d,true,false,,greek000018,,,ichneutae,q7235
 8781c013e50bfcd680539754489bf9561b93ebba,true,false,,,GreekDraCor,6,suppliants,euripides
+87959ea9e258346219316b2b2f5964d7a87826fd,true,false,greek000045,,,,ιππολυτος,q48305
 87e5d7898427f82898784669d59ed7571e97c116,true,false,greek000018,,,,ιχνευται,q7235
 87e8585d11984fdbdbdd4d6683a7c237e3448370,true,false,,,GreekDraCor,24,trachiniae,sophocles
+87f51ec0338694fe2e78fece10600772faf0e700,true,false,greek000007,,,,αιας,q7235
 881138abdcc7f1204a947e58f8a4ceb20ba66764,true,false,,greek000033,,,peace,aristophanes
 88134eac1ed40973e71e62b98333d05e683deefe,true,false,greek000008,,,,χοηφoρoι,q40939
 883752f1c72173c6ae2901c6ef275bdec757ca6e,true,false,greek000013,,,,heracles,q48305
@@ -1248,12 +1307,14 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 8b1ac375edc5ee401a4baa8c6d6e87732b2ea600,true,false,greek000004,,,,eumenides,q40939
 8b1b4a1247670d3b19ef8b9c7f0aa29b3bb19cd1,true,false,greek000038,,,,philoctetes,q7235
 8b68383c95536e6270925a2809a138523ebebe87,true,false,,greek000032,,,acharnians,aristophanes
+8b8afeeff1e29254bcbf6cc93b49512857f920a1,true,false,greek000014,,,,σφηκες,q43353
 8b97adedc19892ddd5ee3051025d518bd4b920ba,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 8b9a80ed49ba377c806b95a27de974494d104f61,true,false,,greek000032,,,acharnians,aristophanes
 8bb5d57c5cb7b116177cd19b2ca1359e8e1ed111,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 8bce72de3b704e2a55e60b7eed918c0433348a45,true,false,greek000038,,,,φιλοκτητης,q7235
 8bde32189ebdb88ed564c451048dc1fd5bb8b18a,true,false,greek000024,,,,τραχινιαι,q7235
 8bf5b0671a53b8fa1f6e70573304801874a581c9,true,false,greek000025,,,,αντιγονη,q7235
+8bf8a710e9f547d38189c60e382ba99b7201bc64,true,false,greek000029,,,,ελενη,q48305
 8c29d7c5c8471642928d48ebfc7cb46076531105,true,false,,greek000002,,,iphigenia in tauris,q48305
 8c3634dd75058645fa9908dae2bfab60e09536ef,true,false,,,GreekDraCor,23,orestes,euripides
 8c37335b7eacb3ed4d02b39fcd40ef9b013ae020,true,false,greek000012,,,,birds,q43353
@@ -1267,6 +1328,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 8d398502c773d0969d013d8d3fe567dacbad5046,true,false,greek000003,,,,εκαβη,q48305
 8d55ebee8ce0feca78d8bd29e312bb676f69d6de,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
 8d66c237188498575ebbd6aba41fd6d32191be16,true,false,greek000029,,,,ελενη,q48305
+8d7f3bb84ad24fa67e7bf07600ad118ece1aba3a,true,false,greek000039,,,,ηλεκτρα,q48305
 8dc1477cd1e49654a45798fb4b5c37f2b5689920,true,false,greek000042,,,,αλκηστις,q48305
 8de3307b23c9197301d259d7bd0fdceff4e640fb,true,false,,,GreekDraCor,29,helen,euripides
 8df1e4cf727626378be8ab3cb03efebd16d154fc,true,false,,greek000029,,,helen,euripides
@@ -1293,6 +1355,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 8fa74f6c7f0a3313efc7a4cc59cfcd00904662af,true,false,greek000018,,,,ichneutae,q7235
 8fbe545204c5b709829e42d016ed60fe397c911e,true,false,greek000035,,,,νεφελαι,q43353
 8fd6d49f2390872e1debd0335514c1160c7829b2,true,false,greek000029,,,,ελενη,q48305
+900b2cbffc55ac7532b6227d3c07b81a060aad46,true,false,greek000025,,,,αντιγονη,q7235
 90200732428410be5d9f95295f301140f8b6cebe,true,false,greek000007,,,,αιας,q7235
 902c1e214142a533049d4e3a5a76d1547e669524,true,false,,greek000015,,,oedipus tyrannus,sophocles
 90640c4692b7abd7e1937d48360824ad114481f0,true,false,greek000009,,,,thesmophoriazusae,q43353
@@ -1353,6 +1416,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 967d2c82b193897575e437f9c5ef060fcb3e5f60,true,false,greek000001,,,,βακχαι,q48305
 968b5ba40674b8245bff2c49d995c7c8bd19e2b0,true,false,greek000031,,,,rhesus,q48305
 96a0a45fd4e8874ac9837e474178cfda288cc64e,true,false,greek000006,,,,ικετιδες,q48305
+96bcaf72af8c6893b7bba06e6811d40186ea2225,true,false,greek000032,,,,αχαρνης,q43353
 96ee531a5fd38bd35fa4e792f28af6660f2a3446,false,false,,,,,,
 971a2e7a580d9660a3486fac73d32629fb4c8007,true,false,,greek000013,,,heracles,euripides
 973865f2c032ab8347bce95dee553fa91afb317a,true,false,greek000018,,,,ιχνευται,q7235
@@ -1375,6 +1439,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 987427444739857c969f5005dd0272fd570c984f,true,false,,greek000027,,,ecclesiazusae,aristophanes
 987838d9db05284d09be8fd3f2fe425760bde240,true,false,greek000045,,,,ιππολυτος,q48305
 9895f697e9dc305c693e0ec8e01da00ed4bb1a9f,true,false,,,GreekDraCor,3,hecuba,euripides
+98bb61cdc37c04dcafa4a1f2fe4b162d0ae63305,true,false,greek000012,,,,ορνιθες,q43353
 98c38cb2b71db65c117f72f9eb8132b11523999d,true,false,greek000024,,,,τραχινιαι,q7235
 9923bb3ba3e5625038f60f1545082e7609964bd1,true,false,,greek000004,,,eumenides,aeschylus
 99392799893b4cbcb6ada40c3f984e9e9b0fef9f,true,false,,greek000023,,,orestes,euripides
@@ -1402,6 +1467,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 9b285f06a6be6cba41d8af5e4b8a0e718cf60c96,true,false,,greek000005,,,seven against thebes,aeschylus
 9b4e415e1b146e582767ce4347c0bcf99ff770df,true,false,greek000033,,,,ειρηνη,q43353
 9b5aed6cb7024418f1a6fee240c95d395f865626,true,false,greek000021,,,,ηλεκτρα,q7235
+9ba43f17c9a7afb1f1811b95cf2f3b79ca806845,true,false,greek000019,,,,τρωαδες,q48305
 9bbbb1303136152eafc28e79a8bbeb83e6a297c5,true,false,,greek000027,,,ecclesiazusae,aristophanes
 9bd51e366ae2c2a6323182f952638671a889e72c,true,false,greek000013,,,,ηρακλης,q48305
 9bde85ddd0479448fb0a99bc74240c11c4de6324,true,false,,greek000010,,,knights,aristophanes
@@ -1419,6 +1485,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 9ca41ef83a2d9552a05d1e9aff931c8932aa473e,true,false,greek000033,,,,peace,q43353
 9cd92bd902c1771a2d0626d498d341e5ff34579c,true,false,,greek000034,,,ion,euripides
 9cea6c9f740ac36b9630c34c92985d469293f7cb,true,false,,greek000035,,,clouds,aristophanes
+9d15715ff01385770cc306d63e83234fbe6afa37,true,false,greek000008,,,,χοηφoρoι,q40939
 9d4449910f75419e8aa8cfdf24b1936fc80482c8,true,false,,greek000031,,,rhesus,q48305
 9d50ceb7e1bee865f2761eee73fe7bd832a44d35,true,false,greek000034,,,,ιων,q48305
 9d5bca82f7d818e690ce473544de800c859edad9,true,false,greek000008,,,,libation bearers,q40939
@@ -1462,6 +1529,7 @@ a2215497b5f6e7ce665e8e5d678c63d0ed7a598b,true,false,greek000028,,,,iphigenia in 
 a2414f2ff5b834e727c6566bf696bcdcf3830b97,true,false,greek000021,,,,ηλεκτρα,q7235
 a25b27ec642581adf90a16ec4de3bdb9a26415bb,true,false,greek000027,,,,ecclesiazusae,q43353
 a291cb03be0bbf6ed1df7fba18a9e2bfbd09baa8,true,false,greek000020,,,,suppliant women,q40939
+a2d7069e95bc6cbd3994b101e7f74595a8a9a1a9,true,false,greek000039,,,,ηλεκτρα,q48305
 a33e8a1377fb7248c9d7b703880ae5a2d4c535a0,true,false,greek000017,,,,βατραχοι,q43353
 a34d4232b51a8516c118ad0c459f491ce624965b,true,false,greek000021,,,,ηλεκτρα,q7235
 a36c4cbd00d25ca42c438a02bba28e5234507465,true,false,greek000021,,,,ηλεκτρα,q7235
@@ -1487,6 +1555,7 @@ a51e943b6c8f3ca36f090d2e5c2240002cf053ae,true,false,greek000022,,,,persians,q409
 a524b6c5af642d94031f46b06b21e8088fa7eeb7,true,false,greek000014,,,,σφηκες,q43353
 a52deba464d8d09b1b0f7657f168544c5605e842,true,false,,greek000020,,,suppliant women,aeschylus
 a533de262e8a9e2a34b7baf176bc3c5c49853c97,true,false,greek000010,,,,knights,q43353
+a54949b3dc1492dead37b43b44324b28a1d036ff,true,false,greek000026,,,,αγαμεμνων,q40939
 a6062c2946c6ce31a2b699ac6d206a7a8eccca93,true,false,greek000033,,,,peace,q43353
 a655f1e790ca2a8bc77d35ec85f98a9e8608224a,true,false,greek000025,,,,αντιγονη,q7235
 a6895c7ba7158c967d66ffc548f940061a2e1ecc,true,false,,greek000023,,,orestes,q48305
@@ -1574,6 +1643,7 @@ b04a9fbdab306efaa646ff00e8337d7e4a2cacb6,true,false,greek000023,,,,ορεστη�
 b074056dee6cfefc5b673667c4852a973d51f920,true,false,greek000034,,,,ιων,q48305
 b0a02ed5a013ca14620f93ee5c8e666ef97f4105,true,false,greek000014,,,,wasps,q43353
 b0bc699842e5d393004f069930a58ac6bea4802c,true,false,greek000037,,,,plutus,q43353
+b0c4a39ee8293a2426fc5b313b8b4aa0a1564f4b,true,false,greek000013,,,,ηρακλης,q48305
 b0c90f330313235842bbd71d13024580a6689704,true,false,greek000029,,,,ελενη,q48305
 b0ed5c1088106d1585e99b58c9fc02a2777d0409,false,false,,,,,,
 b0ef04f4080944c05e4d558a4ab8a6a00c628e64,false,false,,,,,,
@@ -1596,6 +1666,7 @@ b2d2f4f30347826cbec883eb2adf3f342949c076,true,false,greek000024,,,,trachiniae,q7
 b31c9289fec6eda9a8f7cd3b85d7d42a3303aed6,true,false,greek000003,,,,εκαβη,q48305
 b33765cbd93179a0a1b6bade0e1af9d5b885d85b,true,false,,greek000025,,,antigone,sophocles
 b37017e82924d465fc2206dc373cd932f9db9df4,true,false,,greek000035,,,clouds,aristophanes
+b3c428d61e2e0992111fabd5e01be591424447b9,true,false,greek000031,,,,ρησος,q48305
 b3daa447d706537029550d0bb83b22627f9b9cb7,true,false,greek000003,,,,εκαβη,q48305
 b3f4033fe0e76f16eec7f566be2da6c72407db51,true,false,,greek000039,,,electra,euripides
 b3f83e2406c3a75bdf18795b84e4b48fa25a4bac,true,false,,greek000025,,,antigone,sophocles
@@ -1613,8 +1684,10 @@ b547a1bb8452b5edbbb1058a7b4617820bb46dde,false,false,,,,,,
 b567def6c0b6e3a85fa790451f0159153c54f610,true,false,,greek000029,,,helen,euripides
 b584db55044ad515b00cb415d1584903d442a242,true,false,greek000028,,,,iphigenia in aulis,q48305
 b5acf55a59d0eaecf9ce92d0fc4d3cb941755fa8,true,false,,greek000019,,,the trojan women,euripides
+b5bc4031192045148d58e5c24b191491aa971705,true,false,greek000032,,,,αχαρνης,q43353
 b5bd755407167ce8786531d848169a2af6cf7d24,true,false,,greek000021,,,electra,sophocles
 b5d5b6c9089b048aec738d1f0bae78483d1733bb,true,false,greek000003,,,,εκαβη,q48305
+b5dc5fd1f56de4b327a3779a4335d3349279598d,true,false,greek000010,,,,ιππης,q43353
 b5f55e59044b016684edb72ab0c099179dee2341,true,false,greek000006,,,,ικετιδες,q48305
 b61577179c2b653b5b49adc9e3f18806821a9fcc,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
 b6264a0c54e5fe95abdb3b936ec464c51ca7da50,true,false,greek000010,,,,knights,q43353
@@ -1651,6 +1724,7 @@ b92266f57ab338032397c55c1b28cacd0ed6aaee,true,false,,greek000027,,,ecclesiazusae
 b9317b114cb52a7cf43b569f4842f42ab33325fe,true,false,greek000008,,,,χοηφoρoι,q40939
 b938bac5f2a0c013d97f1babde343dbc19948e07,true,false,greek000012,,,,birds,q43353
 b9992e4a75c6ed4235a63b82fc86ccfb1eb170e2,true,false,,greek000016,,,lysistrata,q43353
+b9fe3b5108d9102e30c073ffd7a78e81b2990254,true,false,greek000043,,,,μηδεια,q48305
 ba1fd6a8aae6a138b2571e7848a6adcd65d7c16e,true,false,,,GreekDraCor,33,peace,aristophanes
 ba30991584a8fffe55f8633dcb4eca14fd5523fb,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 ba42da5139cd33011afa740fdae633859216ab14,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
@@ -1664,6 +1738,7 @@ bac15479ed156b595da6c86a5d75a2284d0c040b,true,false,greek000001,,,,βακχαι,
 bad2b858bb6813aef23b3f263d974d83310c9e81,true,false,greek000022,,,,περσαι,q40939
 bb4636706841abdd54a1d2b3429a1c2ba3948268,true,false,,greek000034,,,ion,euripides
 bb4880362bb57e8f85b5861bd78b25afd4b05092,true,false,,,GreekDraCor,38,philoctetes,sophocles
+bb6b6cff7b8e9aeab5f531dcfbe2a19e27251bf1,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 bb6eb8ae82e10720b8bedba8a6927d2b007dd7a7,true,false,,greek000037,,,plutus,aristophanes
 bb6ecfb87c5b5b844dc64e7ddc145d3572a287e8,true,false,,,GreekDraCor,1,bacchae,euripides
 bb6f97989cc8589fd4f8f44fbdc1f08cf7c5668e,true,false,greek000016,,,,λυσιστρατη,q43353
@@ -1700,6 +1775,7 @@ beaae0fad34c172ece2ba71163df3d6b5006b153,true,false,,greek000018,,,ichneutae,sop
 bf063492ce5a69b50f736f6e4d05c3308114d401,true,false,greek000029,,,,ελενη,q48305
 bf0b3f4fe2ad276652561bd77fd302b948858c3b,true,false,,greek000011,,,prometheus bound,aeschylus
 bf576bdc5ab5a5fc46f62c1a73ebaa58aa9ee471,true,false,,greek000001,,,bacchae,q48305
+bf5a5b3e5471bd285573f89c20eabe3b7c5de9d1,true,false,greek000038,,,,φιλοκτητης,q7235
 bf609acf0c81b76f6ae2cb7da15027d57d49b9e5,true,false,greek000013,,,,heracles,q48305
 bf759f12ae4f0073cd03af9f7a0a0f71f4c3f265,true,false,,,GreekDraCor,17,frogs,aristophanes
 bf7cb04b3f23c8e2c6531d8adc6668edf16d8f60,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
@@ -1711,6 +1787,7 @@ c0050412e6879581863bce2006cb4636af9f4c1b,true,false,,greek000006,,,suppliants,eu
 c01a6e97364677d0063f202962b9a4a73154046e,true,false,,greek000028,,,iphigenia in aulis,euripides
 c02f4ac6af6396ea13b022c0b5179ee45b800794,true,false,greek000017,,,,βατραχοι,q43353
 c03f282f49fa38c0d26b40e93c81a51edf2e0547,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
+c0729b47d4f510a5cc61d5620acafb8daede5b55,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 c0a0d7fc458d750636487fafd952d6ec8054bf0b,true,false,greek000024,,,,τραχινιαι,q7235
 c0a59a5b5029f4501f89f00b35ed6e7f97f0d94b,true,false,greek000029,,,,ελενη,q48305
 c101cd961c5dc8a2548a64d96a77003b5fa5be26,true,false,greek000037,,,,plutus,q43353
@@ -1751,9 +1828,11 @@ c52404611839c5bfe71e4216ac183e62567ca466,true,false,greek000015,,,,oedipus tyran
 c5310cf518f2cfa2c7c515cb25f6394d6f3cc52b,true,false,greek000035,,,,νεφελαι,q43353
 c535b0466a72878b9527cb07ff1c46830cae106b,true,false,greek000031,,,,ρησος,q48305
 c54544b11a3d213317127b10bff67e96da975eec,true,false,greek000009,,,,thesmophoriazusae,q43353
+c5533c0ae94e3ca2a523e1de7813c2cfd4d44086,true,false,greek000005,,,,επτα επι θηβας,q40939
 c55a7f922fba54875d4fe0db4b1c7c48072c51cb,true,false,greek000001,,,,ανδρομαχη,q48305
 c578cd66a07d293c25f8386a9c1d70be1ae13a38,true,false,greek000036,,,,oedipus at colonus,q7235
 c5792bfd990ccce048983ab94e485eea4819eae3,true,false,greek000037,,,,πλουτος,q43353
+c5af259d46aeefee83ac9429275225038b2871de,true,false,greek000016,,,,λυσιστρατη,q43353
 c5dba428bd5f050a99f52811d0c55b620f160954,true,false,greek000038,,,,philoctetes,q7235
 c6029a493daf062dcab51428ac5033423c47b7e7,true,false,greek000037,,,,plutus,q43353
 c602abbba1392ce4deacd1b89e840e120144c4a8,true,false,,greek000029,,,helen,q48305
@@ -1787,6 +1866,7 @@ c9dd8c1a804da51c852347d71b3ca6df0640d1ee,true,false,,,GreekDraCor,12,birds,arist
 c9eb4e6e8a27b99493864c928a62cd3c24532503,true,false,greek000009,,,,thesmophoriazusae,q43353
 ca1b10d0afc7472a380197cb992ba1c5fcf201b0,true,false,greek000030,,,,φοινισσαι,q48305
 ca256ed5744bce5b33f55d568813df01a8f6cfb9,true,false,greek000018,,,,ichneutae,q7235
+ca616edab51da5c2b1474a038b779b9ef525c7fb,true,false,greek000027,,,,εκκλησιαζουσαι,q43353
 ca781a9c874b35e31963622bd67460b186641357,true,false,,greek000031,,,rhesus,euripides
 ca7e7daf2f002ff7720498504a5188d150088b96,true,false,greek000043,,,,μηδεια,q48305
 ca823129f40c571c0101647fd5c42582eb04aff5,true,false,,,GreekDraCor,8,libation bearers,aeschylus
@@ -1804,6 +1884,7 @@ cb99f4b3ba5fcc0e04653e02745f05079072672a,true,false,,greek000033,,,peace,aristop
 cb9a556baa931c9da61180fb03e6cde95c7527e0,true,false,greek000016,,,,λυσιστρατη,q43353
 cba59564c76c914cd7961f337ed9b604142e386f,true,false,greek000015,,,,oedipus tyrannus,q7235
 cbbdabefc87705f79b0806e5f61c0e41bdb9bbe8,true,false,,,GreekDraCor,23,orestes,euripides
+cbca04afe7afecac4b55fb7e80737ae46a9a76f7,true,false,greek000044,,,,ηρακλειδαι,q48305
 cbd054d0ef6e9cbee7930af820dd5d434973500b,true,false,,,GreekDraCor,22,persians,aeschylus
 cc16ef6c5ca1c5bed2562614881c77dd660720ac,true,false,,greek000018,,,ichneutae,sophocles
 cc383fad87576bcf9406245356720a19e38c17ae,true,false,,,GreekDraCor,35,clouds,aristophanes
@@ -1998,6 +2079,8 @@ e13c8ac9f4ebb792752bd86df9c8210cd5a02a94,true,false,,greek000002,,,iphigenia in 
 e148ce29f8eb0ea8da374281c1c7632591cbf043,true,false,,,GreekDraCor,36,oedipus at colonus,sophocles
 e1539b57fa771af13941afe9f13240c005429333,true,false,greek000040,greek000040,,,δυσκολος,q118992
 e167ff8aa9b675b52a0c523fca3a82504ab5b403,true,false,greek000016,,,,λυσιστρατη,q43353
+e16ca0d9663d8ce9d67a7153d4fde5cb97b258df,true,false,greek000034,,,,ιων,q48305
+e18115d9a997f1fb090cd5e13ac584711880b1a6,true,false,greek000023,,,,ορεστης,q48305
 e19a49bb7ee591b0077665c61de69191cdbedb9c,true,false,greek000010,,,,knights,q43353
 e1a6ea82eafed3c95f56f9232eebffe326280ea5,false,false,,,,,,
 e1b65b737077332b67d86b1a7a6071934dc1f6c2,true,false,,greek000031,,,rhesus,euripides
@@ -2044,6 +2127,7 @@ e6e138efb26dd09781b524a7ef1996f2baf6893e,true,false,,greek000008,,,libation bear
 e6e32f1ee92bedfc84a94346839939403abf3528,true,false,greek000001,,,,βακχαι,q48305
 e6eb43f735a3f78d31b040242105038019689b54,true,false,,greek000014,,,wasps,aristophanes
 e70b77e313c8ed70ee36c7ca075aca2ae231c122,true,false,greek000022,,,,περσαι,q40939
+e7145e2ca5d133acadd64344cdc67e6782587510,false,false,,,,,,
 e79d6b268a1288ed878b1b9f3edce3dd5744a39c,true,false,,greek000005,,,seven against thebes,aeschylus
 e7c5401f39b00fda242577daa58033ba04a69770,true,false,,greek000012,,,birds,aristophanes
 e7f07232eb1da658c6404b6aa07aa0167f06e529,true,false,,greek000007,,,ajax,q7235
@@ -2077,6 +2161,7 @@ eabe255e35b43f76f727f49f241be466815f624e,true,false,,greek000018,,,ichneutae,sop
 eb11cea51329ceb8afe122ef625e9023daf02b99,true,false,greek000008,,,,χοηφoρoι,q40939
 eb26c094f7b404a4110cbfb2dcb58d3c73b4b8a3,true,false,greek000031,,,,rhesus,q48305
 eb270de95b7d81ea0d8e96b91e2c8ccd3507c7e9,true,false,greek000034,,,,ion,q48305
+eb35a3cb1ab9e5f217d45777f2d1b9aef6afbb7d,true,false,greek000002,,,,ιφιγενεια εν ταυροις,q48305
 eb4b547a9a94a5293fe9c4b4418433e2f135285b,true,false,greek000008,,,,libation bearers,q40939
 eb501cf8716753162d7e94ee79edbb5b9666d55c,true,false,greek000005,,,,επτα επι θηβας,q40939
 eb6041283327d9bec67b4acabcb574a87ddc1cd8,true,false,greek000039,,,,electra,q48305
@@ -2107,6 +2192,7 @@ ed9e75a774e8cbe4b6e4f5985f2f62439f57de47,true,false,,greek000015,,,oedipus tyran
 ed9ef2a93bb88c0d7bf690ea5ab42cbd6632c515,true,false,greek000021,,,,electra,q7235
 eda54808f77a9451414b884c060dcd2452ae5303,true,false,,greek000003,,,hecuba,euripides
 edaf96366165fede734b59402e50e870cc42ebb3,true,false,,,GreekDraCor,24,trachiniae,sophocles
+edb534b7d05ae7bb22e4a895bdd20e7e7c4b62d9,true,false,greek000007,,,,αιας,q7235
 edccd99de4600b27d1090202c1d92ff8cb20cc19,true,false,greek000035,,,,νεφελαι,q43353
 edde69f57e18ace75817bf0204e593223f49ecde,true,false,,greek000034,,,ion,euripides
 ede41f41615ee9547a620556608c2072100fc70b,true,false,,greek000003,,,hecuba,euripides
@@ -2147,6 +2233,7 @@ f17827b90aa2d8e29e6029c617603db5924be2f2,true,false,greek000038,,,,φιλοκτ�
 f178cd65809ffacb084195294503cc6c747c767b,true,false,greek000010,,,,ιππης,q43353
 f18160f0a2d82c4e9b5148999f36e17b8a58f5be,true,false,,greek000037,,,plutus,q43353
 f1a782184e23c271234c2dda43bd79b1a628df68,true,false,greek000020,,,,ικετιδες,q40939
+f1ac82210c4c8c34931a9a520e91b2f41c6f272b,true,false,greek000038,,,,φιλοκτητης,q7235
 f1d06e55fb6661a94facc50b3495f33757d5ba4c,true,false,greek000035,,,,clouds,q43353
 f1e60e20c29f8a50dc31f058d302c3f9852c129b,true,false,greek000022,,,,persians,q40939
 f253bb8546c9d518cf501be598770b290bebc500,true,false,greek000011,,,,prometheus bound,q40939
@@ -2194,16 +2281,19 @@ f6a50d5651259f125f21ce3de47611ed4a15fb8a,true,false,greek000011,,,,προμηθ�
 f6c0a58fbec82ab6453c591c2c66eca208daf390,true,false,greek000001,,,,bacchae,q48305
 f6ee276874f40207a6b39abf3736e970bac1072e,true,false,,greek000031,,,rhesus,euripides
 f6f4d1abcbf4f0c977d61788d6802f826c668f90,true,false,,greek000031,,,rhesus,euripides
+f7042d872f4d38f409aea912c4112b04b99c548e,true,false,greek000004,,,,ευμενιδες,q40939
 f7087f7085187184ab85697428cdd68975b942e6,true,false,greek000040,greek000040,,,dyskolos,q118992
 f7435da66a61a7444c5feafc3ba032190b719605,true,false,greek000032,,,,acharnians,q43353
 f75f7ebd508c36cca1b72dcbea0f781abcaad3fc,true,false,,greek000031,,,rhesus,euripides
 f76ab07ab80a32c54e36852c17fdf4ce066d56be,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 f774d2d9889831efd6699d16e54d87a822a045ca,true,false,greek000020,,,,ικετιδες,q40939
+f78a2fea0659a5d407087423f247aec91b70b2a4,true,false,greek000013,,,,ηρακλης,q48305
 f794ef0322386decfa5098dc1038e017c5974109,true,false,,greek000033,,,peace,q43353
 f7b9018d1564b4d959485c192eb17f424db8f69d,true,false,greek000017,,,,βατραχοι,q43353
 f7ec7f30fd600248cc232916ebf3c5e4040709b8,true,false,,greek000038,,,philoctetes,sophocles
 f7ff12607e374c3d96ed12b51f05ecd175b2da06,true,false,,greek000016,,,lysistrata,q43353
 f80e17353d08412bd7114b287ec1638044e0000d,true,false,,greek000008,,,libation bearers,aeschylus
+f8181e60d16b35e88b2e11604ebb06373f742998,true,false,greek000043,,,,μηδεια,q48305
 f839ec484144c6fe55ceade4da224ba7822a249a,true,false,,greek000010,,,knights,aristophanes
 f8739916ef5fa84e760e4f8f1cc12b79d6513bc2,true,false,greek000021,,,,ηλεκτρα,q7235
 f874e8aa384dc60e32d366956330c9b1a6a489d2,true,false,,,GreekDraCor,13,heracles,euripides
@@ -2224,6 +2314,7 @@ fa07b881e05f5ef1a7b1d1a675c7436d90f7d41f,true,false,greek000035,,,,νεφελα�
 fa7a7b601b49afeb831884b75c07c6cc1dcdbc32,true,false,greek000017,,,,frogs,q43353
 fa9770f778a7e5b3bdbc35ca80ca98adb123ff52,true,false,greek000035,,,,νεφελαι,q43353
 faa95e1a0588883089938e27cd15b6a62da981df,true,false,greek000013,,,,ηρακλης,q48305
+fab330c791a39cec2fdabc61947df1da7f8bdb0a,true,false,greek000004,,,,ευμενιδες,q40939
 fab71e923cda58d4454e83ee91d523a890cf32b6,true,false,greek000028,,,,ιφιγενεια εν αυλιδι,q48305
 fabe593f94adb23be58b45ca8cc7ad7f82c7621a,true,false,greek000026,,,,agamemnon,q40939
 facf9224ff5ae4e8828a9a86d134f179886c5f5a,true,false,greek000003,,,,hecuba,q48305
@@ -2248,6 +2339,7 @@ fd1eb27c1ee7667329da36e89d7677d08f7b7d28,true,false,,greek000023,,,orestes,eurip
 fd57eb92b7038723f74e4f3824fbd913585876b6,true,false,greek000036,,,,οιδιπους επι κολωνω,q7235
 fd6a757d3c7810bb71ebcad9286d1b61e72980a2,true,false,,,GreekDraCor,16,lysistrata,aristophanes
 fde3301557b4184f565489f2a9f8e13bc5352f85,true,false,,greek000018,,,ichneutae,q7235
+fdedf14e8e5470be5bd4f72fc741ee7663586463,true,false,greek000011,,,,προμηθευς δεσμωτης,q40939
 fdff06c82c66a8f4c502761b75642f9627b4dde4,true,false,greek000022,,,,περσαι,q40939
 fe1cb57344eccd830159d99a49f0bc4dc0ef42cd,true,false,,greek000017,,,frogs,aristophanes
 fe3d7047e1e6829358e71abb08e47911d7a0bcca,true,false,greek000031,,,,ρησος,q48305

@@ -1,6 +1,6 @@
 {
-  "source": "https://raw.githubusercontent.com/dracor-org/dracor-registry/0532d4b829347806c72fcbef87ded47d8092c6b0/corpora.json",
-  "commit": "0532d4b829347806c72fcbef87ded47d8092c6b0",
+  "source": "https://raw.githubusercontent.com/dracor-org/dracor-registry/8a8975ae40c8077425d5e4c774df836346cab6dc/corpora.json",
+  "commit": "8a8975ae40c8077425d5e4c774df836346cab6dc",
   "corpora": [
     {
       "name": "als",
@@ -74,8 +74,8 @@
       "name": "est",
       "title": "Estonian Drama Corpus",
       "repository": "https://github.com/dracor-org/estdracor",
-      "description": "Coming soon.",
-      "status": "draft",
+      "description": "Edited by Ove Üllar Viesemann and Botond Szemes from the [DigiTS Research Group](https://digits.ut.ee/). Features Estonian plays from the beginning of Estonian drama in 1870 to the first half of the 20th century. For a corpus description and full credits, please see the [README on GitHub](https://github.com/dracor-org/estdracor).",
+      "status": "published",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/share-your-work/public-domain/cc0/"
@@ -122,7 +122,7 @@
       "description": "Edited by [Frank Fischer](https://lehkost.github.io/). This corpus contains all 37 of Shakespeare's plays in their German translations published by Schlegel and Tieck, in the edition of Aufbau-Verlag Berlin/Weimar (3rd edition 1975), which is based on the last edition published during Schlegel's lifetime (3rd edition 1843/44). The digitised print edition was procured from [Zeno.org](http://www.zeno.org/nid/20005683920) (via TextGrid Repository), which also provided an additional play (»Die beiden edlen Vettern«) that Shakespeare is now considered to have co-authored. For a full description please see the [README on GitHub](https://github.com/dracor-org/gershdracor).",
       "license": {
         "name": "CC0",
-        "url": "https://creativecommons.org/share-your-work/public-domain/cc0/"
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     },
     {
@@ -130,10 +130,10 @@
       "title": "Greek Drama Corpus",
       "repository": "https://github.com/dracor-org/greekdracor",
       "status": "published",
-      "description": "39 plays derived from [Perseus Digital Library](http://www.perseus.tufts.edu/hopper/opensource/download), licenced under CC BY-SA 3.0 US. Menander's comedy \"Dyskolos\" derived from Wikisource, licenced under CC BY-SA 3.0. Maintained by Julia Jennifer Beine and Frank Fischer. Corpus description and list of enhancements in the [README on GitHub](https://github.com/dracor-org/greekdracor).",
+      "description": "45 plays derived from [Perseus Digital Library](https://github.com/PerseusDL/canonical-greekLit), licensed under CC BY-SA 4.0. Menander’s comedy “Dyskolos” derived from Wikisource, licensed under CC BY-SA 3.0. Maintained by Julia Jennifer Beine and Frank Fischer. For corpus description and citation, please see the [README on GitHub](https://github.com/dracor-org/greekdracor).",
       "license": {
-        "name": "CC BY-SA 3.0 US",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {
@@ -235,7 +235,7 @@
       "title": "Roman Drama Corpus",
       "repository": "https://github.com/dracor-org/romdracor",
       "status": "published",
-      "description": "Derived from [Perseus Digital Library](http://www.perseus.tufts.edu/hopper/opensource/download), updated to [TEI P5](https://tei-c.org/guidelines/p5/) and enhanced by Julia Jennifer Beine and Frank Fischer (both Freie Universität Berlin). Features 36 plays (20 comedies by Plautus, 6 comedies by Terence, 10 tragedies by Seneca). For corpus description and full credits please see the [README on GitHub](https://github.com/dracor-org/romdracor).",
+      "description": "36 plays derived from [Perseus Digital Library](http://www.perseus.tufts.edu/hopper/opensource/download), updated to [TEI P5](https://tei-c.org/guidelines/p5/) and enhanced by Julia Jennifer Beine (University of Würzburg) and Frank Fischer (Freie Universität Berlin). Features 36 plays (20 comedies by Plautus, 6 comedies by Terence, 10 tragedies by Seneca). For corpus description and citation, please see the [README on GitHub](https://github.com/dracor-org/romdracor).",
       "license": {
         "name": "CC BY-SA 3.0 US",
         "url": "https://creativecommons.org/licenses/by-sa/3.0/us/"
