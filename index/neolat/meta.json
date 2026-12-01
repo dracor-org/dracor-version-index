@@ -11,7 +11,7 @@
   "counts": {
     "first_parent_commits": 221,
     "side_commits_merged": 390,
-    "side_commits_unmerged": 7,
+    "side_commits_unmerged": 8,
     "intervals": 484,
     "tei_ids": 40,
     "tei_ids_valid_at_head": 40,
@@ -41,9 +41,9 @@
     "legacy_numeric_rule": []
   },
   "side_commits": {
-    "side_commits": 397,
-    "with_base": 397,
-    "delta_rows": 1228,
+    "side_commits": 398,
+    "with_base": 398,
+    "delta_rows": 1229,
     "tei_delta_rows_by_method": {
       "file": 766,
       "title": 2,
@@ -219,8 +219,8 @@
     }
   },
   "last_run": {
-    "start_seq": 0,
-    "commits_processed": 221,
+    "start_seq": 221,
+    "commits_processed": 0,
     "blobs_fetched_for_blobless_clone": 0
   }
 }
