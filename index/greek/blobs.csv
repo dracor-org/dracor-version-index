@@ -443,6 +443,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 312e4613abebb50a5ce59f95011ad596e331f926,true,false,greek000036,,,,oedipus at colonus,q7235
 314057767ea0e74c027e1e71b5ccd96e53657569,true,false,greek000013,,,,ηρακλης,q48305
 317082400d5a6c439db9e2d0797236fd62e6aef1,true,false,,greek000011,,,prometheus bound,aeschylus
+31769e3dc6d7669bcc767e08b1d05954be2e81e5,false,false,,,,,,
 31a3a17067b9b33f4b2dda987399c42497fbed8b,true,false,greek000030,,,,φοινισσαι,q48305
 31e7e6599213f4e096d736c4b7236acede4cbfa4,true,false,,greek000015,,,oedipus tyrannus,sophocles
 31ef7c41a5912cfcaf536e9607bd34e3695013fb,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
@@ -2010,6 +2011,7 @@ d9c0ef480fe52318b83af29b3d111ba9474a08eb,true,false,greek000004,,,,eumenides,q40
 d9ccbb172378a2221b8dcaf92bbe3abd56114fc0,true,false,greek000017,,,,βατραχοι,q43353
 da1ace530c7e04c20ae37a875bf399b60f6e80b8,true,false,greek000020,,,,ικετιδες,q40939
 da261e83cb89ec49c0bd85e8727f345d1a0edba5,true,false,,greek000012,,,birds,aristophanes
+da437c8c7938fd79fdf42b2348979974f54b583c,false,false,,,,,,
 da4aace9b128fc0008ae4b175db2a989b76168af,true,false,,,GreekDraCor,7,ajax,sophocles
 da5a1005ad63eb4a22fc154ccebd5a168f3adf62,true,false,greek000009,,,,θεσμοφοριαζουσαι,q43353
 da76f37d8b1d8aee447c1d47957c92c54d165a7c,true,false,,greek000034,,,ion,euripides
