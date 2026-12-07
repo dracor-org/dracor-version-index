@@ -3,3 +3,5 @@ commit,base_seq,change,path,blob,key,kind,id_in_file,id_method
 1eba4a6d8b313aa7bcf78c956038abb5bea773af,22,M,tei/gogol-revizor.xml,631072d790f2d1b06187c360901d0b9d296e1a90,test000001,tei,test000001,file
 d1d101e55f44217c0c84a1f0d146ee43fb6bcbcf,33,M,.github/workflows/validation.yml,47ca3c5b61224cce16084f1975403a87f4806ceb,.github/workflows/validation.yml,other,,
 d09d08cfd293875c700aafada9417e76a987bf15,34,M,.github/workflows/validation.yml,fd0bafa84740ba06f833a2df3341a63153a40151,.github/workflows/validation.yml,other,,
+37d13aca0c1c7c55b500f9879c592c53ada6bff1,74,A,.github/workflows/release.yml,bfd971f4735121a3e2e93ee088b7a5b3bb11ebc1,.github/workflows/release.yml,other,,
+37d13aca0c1c7c55b500f9879c592c53ada6bff1,74,M,README.md,ecef0701586f2a47bae014c419d4dad45f0183e4,README.md,other,,
