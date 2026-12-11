@@ -1049,6 +1049,9 @@ ce4b4ae437b24104d43cefa774be9ee8661d57f2,207,M,meta.yaml,bea78368ea01a6eac46b3cd
 ce4b4ae437b24104d43cefa774be9ee8661d57f2,207,M,tei/muretus-iulius-caesar.xml,833b14ed35212f6d70a02f0c2325887e5347b1a0,neolat000112,tei,neolat000112,file
 ceec9e36050e14d36a1484d95affaf6f97be3aaf,218,M,README.md,47e285b2fd8e84aac9ab9e8babe5e3e2bd64716e,README.md,other,,
 979299d390d2666cd186847d902bf45d9ffd9a09,219,M,meta.yaml,9d00b2440de5d562e3297a0484ec133d40f23138,meta.yaml,other,,
+d66c59dfb2b71649b8893bb5603bfd84d08e17f1,220,M,.github/workflows/meta-validation.yml,0f5758d0e1b9a7d807a5a577fa06dbd906d44495,.github/workflows/meta-validation.yml,other,,
+43656f9d91264ef5101b549ad7eea81c5a2e3263,221,M,tei/macropedius-asotus-evangelicus.xml,f623bfbbe26749df4a15025283846c37d42d797c,neolat000103,tei,neolat000103,file
+939841af324259e1ee5112212b5d899916e30984,221,M,tei/macropedius-lazarus-mendicus.xml,2e8f25e39867dc13d1f54ef214ada53b5596df24,neolat000108,tei,neolat000108,file
 153a69c41371b9524fa7672d7f2908d2e2317676,94,A,skeleton.xsl,6af186321dbc446122a1aeaaee75d99bea3a3aa1,skeleton.xsl,other,,
 67932d578f66eb5048fdee8e929307b6ee5e7aab,94,M,package.json,178f9cf55e1d8a6328149063c2cb230a85a747e9,package.json,other,,
 67932d578f66eb5048fdee8e929307b6ee5e7aab,94,A,skeleton.xsl,6af186321dbc446122a1aeaaee75d99bea3a3aa1,skeleton.xsl,other,,
@@ -1227,4 +1230,3 @@ a1525c1a534a6e3cdbe5e0d9d356774db2e49fc4,95,A,docx/caussinus-felicitas.docx,d6cd
 a1525c1a534a6e3cdbe5e0d9d356774db2e49fc4,95,A,tei/caussinus-felicitas.xml,7a1f657dc079b3876397a127e6b86e60a9aa29f3,neolat000006,tei,neolat000006,file
 98b99951661a6dcb54425216a0df4770406bda6b,95,A,docx/caussinus-felicitas.docx,d6cd6ba9635ce7d857d071cc2c346c35b02c7c8c,docx/caussinus-felicitas.docx,other,,
 98b99951661a6dcb54425216a0df4770406bda6b,95,A,tei/caussinus-felicitas.xml,5526b06296efb63360936ff2d6c37f151ba71125,neolat000006,tei,neolat000006,file
-d66c59dfb2b71649b8893bb5603bfd84d08e17f1,220,M,.github/workflows/meta-validation.yml,0f5758d0e1b9a7d807a5a577fa06dbd906d44495,.github/workflows/meta-validation.yml,other,,

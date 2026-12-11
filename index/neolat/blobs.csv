@@ -104,6 +104,7 @@ blob,tei,malformed,xmlid,idno,legacy_type,legacy_value,title,authors
 2dc3952037ff437f02c679c194c3ae819c3597a9,true,false,neolat000137,,,,iosephus,schonaeus
 2dd6c76de348da2a2f4db4f0e327a8b7de079040,true,false,neolat000124,,,,iosephiados,rochotius
 2e4d1e269ea0d8996999a2fab36a82b3d983bcbb,true,false,neolat000004,,,,susanna,placentius
+2e8f25e39867dc13d1f54ef214ada53b5596df24,true,false,neolat000108,,,,lazarus mendicus,macropedius
 2eda9bccb239cd8edb003cfe270491f9b3a79e85,true,false,neolat000131,,,,ananias,schonaeus
 2f684065bf604f3a1f73c8cab8067c141a0452f7,true,false,neolat000005,,,,rebelles,macropedius
 2fa6a87dca88bedaec40961a801429ea46856aa6,true,false,neolatXXXXXX,,,,susanna,119790009
@@ -534,6 +535,7 @@ f2fda83aed0cc857d7eacba624e1097428ce078b,true,false,neolat000001,,,,hecastus,mac
 f41830fee3e27bdf82114e7ee45b91a3ff42f82a,true,false,neolat000002,,,,iudicium paridis,locher
 f4d52ded9a3cbb824ea403833477698119653980,true,false,neolat000119,,,,scaenica progymnasmata,reuchlin
 f5fd27a1e1a6e630c149d19de524c42d5fde32f4,true,false,neolat000176,,,,dormientes,du cygne
+f623bfbbe26749df4a15025283846c37d42d797c,true,false,neolat000103,,,,asotus evangelicus,macropedius
 f6259583fd47b248dc98f0253f6f257ef4cc33c8,true,false,neolat000154,,,,pendularia,q110215354
 f6352290381a74f6b059f30361b7f02eaf291975,true,false,neolat000177,,,,dos,du cygne
 f65fceea79124513ca341e4dfd3e647e0f07a480,true,false,neolat000007,,,,innocentia victrix sive genovefa,aler
