@@ -6094,6 +6094,9 @@ dd5b216087199f1a3e84865af4d5bfdcdbe8a7a0,123,A,CITATION.cff,f6ae288387cb6e03afbe
 8c73b2d553f1ae421fcaf4009c09c7e3770a1844,124,M,CLAUDE.md,d2450cb04fd22b6831c39413098b16c23ce56ae0,CLAUDE.md,other,,
 8c73b2d553f1ae421fcaf4009c09c7e3770a1844,124,M,README.md,fea1d9840d8411f178bbc55e890630550113e9f6,README.md,other,,
 8c73b2d553f1ae421fcaf4009c09c7e3770a1844,124,M,corpus.xml,5266ac402c359169d2121e405a765481248badd2,corpus.xml,other,,
+9e0a983df2ab5b5fd1d98a971d23ef1cd04c1b37,126,M,.github/workflows/release.yml,dcbc3c7bb1fa4a9b687ffe2e24838ae27496aba6,.github/workflows/release.yml,other,,
+9e0a983df2ab5b5fd1d98a971d23ef1cd04c1b37,126,M,.github/workflows/validation.yml,438edb93ea60dea0d0c3fea8c49a0f95ed1265ac,.github/workflows/validation.yml,other,,
+9e0a983df2ab5b5fd1d98a971d23ef1cd04c1b37,126,M,README.md,917c4a7c99a5ce3455bfe1746824f8688490aa47,README.md,other,,
 b6eed9c9b06ab31d279d33f1e2db438828a26eb4,73,M,tei/sophocles-oedipus-tyrannus.xml,efeb3eca31fdda68b0ac39764e656f5f6f2dcebb,greek000015,tei,greek000015,file
 1bc51f241904b22a0ab8daeecce960969d8b6845,73,M,tei/sophocles-oedipus-tyrannus.xml,cb98e9108614dca6189db37362fa12cf95dcdbd8,greek000015,tei,greek000015,file
 c33bf82fc4284bfa2aeabd609d4dbd825037a27e,94,A,headers/euripides-alcestis.xml,7459c6b9dd06272df2dcf33bd8777b3872ee52c6,greek000001,tei,greek000001,file

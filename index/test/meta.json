@@ -4,21 +4,21 @@
   "branch": "main",
   "branch_from_url_fragment": false,
   "branch_warning": null,
-  "head": "2cebfd3a4e273531dc1bf2d16f1f60018fb0fc63",
+  "head": "21bfcd8f3c333b4d392d9e22ea0dc85dba1c744e",
   "api_commit": null,
   "api_commit_seq": null,
   "api_commit_on_side_branch": false,
   "counts": {
-    "first_parent_commits": 75,
+    "first_parent_commits": 76,
     "side_commits_merged": 4,
-    "side_commits_unmerged": 1,
-    "intervals": 109,
+    "side_commits_unmerged": 0,
+    "intervals": 113,
     "tei_ids": 5,
     "tei_ids_valid_at_head": 4,
     "tei_files_at_head": 4,
     "distinct_tei_blobs": 55,
-    "tei_file_commit_pairs": 303,
-    "dedup_factor": 5.51,
+    "tei_file_commit_pairs": 307,
+    "dedup_factor": 5.58,
     "tei_noid_intervals": 14,
     "last_seq_with_noid_tei": 8,
     "tei_unresolved_intervals": 1,
@@ -51,16 +51,16 @@
     "legacy_numeric_rule": []
   },
   "side_commits": {
-    "side_commits": 5,
-    "with_base": 5,
-    "delta_rows": 6,
+    "side_commits": 4,
+    "with_base": 4,
+    "delta_rows": 4,
     "tei_delta_rows_by_method": {
       "file": 1
     }
   },
   "state": {
-    "last_commit": "2cebfd3a4e273531dc1bf2d16f1f60018fb0fc63",
-    "last_seq": 74,
+    "last_commit": "21bfcd8f3c333b4d392d9e22ea0dc85dba1c744e",
+    "last_seq": 75,
     "dups_open": {},
     "last_seen_id": {
       "swe000041": [
@@ -80,19 +80,19 @@
         "tei/shakespeare-macbeth.xml"
       ],
       "test000001": [
-        74,
+        75,
         "tei/gogol-revizor.xml"
       ],
       "test000002": [
-        74,
+        75,
         "tei/lessing-emilia-galotti.xml"
       ],
       "test000003": [
-        74,
+        75,
         "tei/shakespeare-macbeth.xml"
       ],
       "test000004": [
-        74,
+        75,
         "tei/strindberg-froken-julie.xml"
       ],
       "test000005": [
@@ -103,7 +103,7 @@
   },
   "last_run": {
     "start_seq": 75,
-    "commits_processed": 0,
-    "blobs_fetched_for_blobless_clone": 0
+    "commits_processed": 1,
+    "blobs_fetched_for_blobless_clone": 1
   }
 }
