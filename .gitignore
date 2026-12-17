@@ -7,3 +7,8 @@ CLAUDE.md
 versions-index.md
 *.log
 summary.tsv
+
+# correspondence and other private material, never published
+private/
+*.eml
+.DS_Store

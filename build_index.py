@@ -40,6 +40,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import io
 import os
 import json
@@ -826,9 +827,20 @@ def _count(it):
     return d
 
 
+def fetch_json(url: str):
+    """GET a JSON document. dracor.org sends gzip even when not asked to (since 2026-12-14 also
+    for /corpora), so decompress by the magic number rather than trusting the headers."""
+    req = urllib.request.Request(url, headers={"Accept": "application/json", "Accept-Encoding": "gzip",
+                                               "User-Agent": "dracor-version-index"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        data = r.read()
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return json.loads(data)
+
+
 def corpora_from_api() -> dict[str, dict]:
-    with urllib.request.urlopen(API, timeout=60) as r:
-        return {c["name"]: c for c in json.load(r)}
+    return {c["name"]: c for c in fetch_json(API)}
 
 
 def corpora_to_index(api: dict[str, dict], registry: Path) -> dict[str, dict]:
@@ -864,8 +876,7 @@ def save_registry(out: Path):
         if f.exists() and json.loads(f.read_text()).get("commit") == sha:
             return
         url = f"https://raw.githubusercontent.com/dracor-org/dracor-registry/{sha}/corpora.json"
-        with urllib.request.urlopen(url, timeout=60) as r:
-            corpora = json.load(r)
+        corpora = fetch_json(url)
         out.mkdir(parents=True, exist_ok=True)
         f.write_text(json.dumps({"source": url, "commit": sha, "corpora": corpora},
                                 indent=2, ensure_ascii=False) + "\n")
