@@ -1,4 +1,4 @@
-# Runs in dracor-org/version-index, which holds these scripts and the index/ folder. Never put
+# Runs in dracor-org/dracor-version-index, which holds these scripts and the index/ folder. Never put
 # it into a corpus repository: every index commit would then change the history it describes.
 #
 # What it does: brings index/ up to date with all DraCor corpus repositories, tests the corpora
