@@ -548,3 +548,7 @@ checks pass as long as the difference stays exactly the known one.
   [doi:10.5281/zenodo.15301341](https://doi.org/10.5281/zenodo.15301341)
 - DraCor Technical Reports and System Documentation:
   <https://dracor-org.github.io/dracor-tech-reports/>
+
+## Acknowledgements
+
+The versions index, i.e. the scripts that derive corpus and play versions from the Git histories of the DraCor corpus repositories and keep the index up to date, has been developed in 2026 in the context of "[DraCorOS. Fostering Open Science in Digital Humanities by connecting the 'DraCor' Ecosystem to EOSC](https://oscars-project.eu/projects/dracoros-fostering-open-science-digital-humanities-connecting-dracor-ecosystem-eosc)", a project funded by [OSCARS](https://oscars-project.eu/). We acknowledge the OSCARS project, which has received funding from the European Commission's Horizon Europe Research and Innovation programme under grant agreement Nº. [101129751](https://cordis.europa.eu/project/id/101129751).
