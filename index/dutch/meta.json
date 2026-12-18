@@ -5,8 +5,8 @@
   "branch_from_url_fragment": false,
   "branch_warning": null,
   "head": "abd7ec8f01e12cdec7b7a5f27a9d109c0e5bf088",
-  "api_commit": "7b5ade5dd236ff90b44c5c2f1dcd07ce04ac729b",
-  "api_commit_seq": 90,
+  "api_commit": "abd7ec8f01e12cdec7b7a5f27a9d109c0e5bf088",
+  "api_commit_seq": 99,
   "api_commit_on_side_branch": false,
   "counts": {
     "first_parent_commits": 100,
@@ -934,8 +934,8 @@
     }
   },
   "last_run": {
-    "start_seq": 0,
-    "commits_processed": 100,
+    "start_seq": 100,
+    "commits_processed": 0,
     "blobs_fetched_for_blobless_clone": 0
   }
 }
